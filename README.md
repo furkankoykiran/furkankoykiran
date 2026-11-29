@@ -157,14 +157,14 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Open-Source Contributions
 
 <!-- CONTRIBUTIONS_START -->
-- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 152.6k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
-- **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 101.2k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
-- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 67.3k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
+- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 152.8k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
+- **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 101.3k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
+- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 67.9k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
 - **[teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py)** ★ 20.4k: [Add notebook metadata export with sources list](https://github.com/teng-lin/notebooklm-py/pull/174)
 - **[keploy/keploy](https://github.com/keploy/keploy)** ★ 20k: [Use-after-close in isGoBinary function](https://github.com/keploy/keploy/pull/3927) · [Close response bodies in MockOutgoing and UpdateMockParams](https://github.com/keploy/keploy/pull/3932)
 - **[Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer)** ★ 3.9k: [Add English README](https://github.com/Mouseww/anything-analyzer/pull/13)
 - **[TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)** ★ 1.2k: [Add Telegram Ads MCP to Marketing, Sales & CRM](https://github.com/TensorBlock/awesome-mcp-servers/pull/6565)
-- **[Rishikant181/Rettiwt-API](https://github.com/Rishikant181/Rettiwt-API)** ★ 906: [Fixed error handling for errors returned with Twitter API 200 OK responses](https://github.com/Rishikant181/Rettiwt-API/pull/797)
+- **[Rishikant181/Rettiwt-API](https://github.com/Rishikant181/Rettiwt-API)** ★ 905: [Fixed error handling for errors returned with Twitter API 200 OK responses](https://github.com/Rishikant181/Rettiwt-API/pull/797)
 
 **12 merged pull requests across 9 open-source projects.** Full list: [furkankoykiran.com.tr/en/contributions](https://furkankoykiran.com.tr/en/contributions/)
 <!-- CONTRIBUTIONS_END -->
@@ -174,6 +174,18 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Recent GitHub Activity
 
 <!-- ACTIVITY_START -->
+- **Nov 29** - Starred [panxunying/ai-coding-welfare](https://github.com/panxunying/ai-coding-welfare)
+- **Nov 29** - Starred [miztertea/nim-proxy](https://github.com/miztertea/nim-proxy)
+- **Nov 29** - Starred [piyush-tyagi-13/llm-keypool](https://github.com/piyush-tyagi-13/llm-keypool)
+- **Nov 29** - Starred [openfreerouter/freerouter](https://github.com/openfreerouter/freerouter)
+- **Nov 29** - Starred [D3-vin/Zcode2Api](https://github.com/D3-vin/Zcode2Api)
+- **Nov 29** - Starred [cyberanrhy/claude-web2api](https://github.com/cyberanrhy/claude-web2api)
+- **Nov 29** - Starred [AbdullahArean/Web2API](https://github.com/AbdullahArean/Web2API)
+- **Nov 29** - Starred [zexadev/gemini-web2api-go](https://github.com/zexadev/gemini-web2api-go)
+- **Nov 29** - Starred [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api)
+- **Nov 29** - Pushed to [furkankoykiran/telegram-ads-mcp](https://github.com/furkankoykiran/telegram-ads-mcp)
+- **Nov 28** - Starred [QuantumNous/new-api](https://github.com/QuantumNous/new-api)
+- **Nov 28** - Starred [songquanpeng/one-api](https://github.com/songquanpeng/one-api)
 - **Nov 27** - Starred [Temporalitas/ipv6-proxy-server](https://github.com/Temporalitas/ipv6-proxy-server)
 - **Nov 27** - Starred [Ge0rg3/requests-ip-rotator](https://github.com/Ge0rg3/requests-ip-rotator)
 - **Nov 25** - Starred [1276486/ZERO-X-Bypass-Jailbreak](https://github.com/1276486/ZERO-X-Bypass-Jailbreak)
@@ -182,18 +194,6 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 - **Nov 24** - Starred [mddanishyusuf/kurz](https://github.com/mddanishyusuf/kurz)
 - **Nov 23** - Commented on PR [#20258](https://github.com/punkpeye/awesome-mcp-servers/pull/20258#issuecomment-7112836185) in [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
 - **Nov 23** - Starred [5hirish/duct](https://github.com/5hirish/duct)
-- **Nov 23** - Pushed to [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
-- **Nov 23** - Merged PR [#10](https://github.com/furkankoykiran/blog/pull/10) in [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
-- **Nov 23** - Commented on PR [#2](https://github.com/furkankoykiran/hues-and-cues/pull/2#issuecomment-7105405005) in [furkankoykiran/hues-and-cues](https://github.com/furkankoykiran/hues-and-cues)
-- **Nov 23** - Opened PR [#10](https://github.com/furkankoykiran/blog/pull/10) in [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
-- **Nov 23** - Merged PR [#9](https://github.com/furkankoykiran/blog/pull/9) in [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
-- **Nov 23** - Opened PR [#9](https://github.com/furkankoykiran/blog/pull/9) in [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
-- **Nov 23** - Merged PR [#7](https://github.com/furkankoykiran/blog/pull/7) in [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
-- **Nov 23** - Merged PR [#6](https://github.com/furkankoykiran/furkankoykiran.github.io/pull/6) in [furkankoykiran/furkankoykiran.github.io](https://github.com/furkankoykiran/furkankoykiran.github.io)
-- **Nov 23** - Opened PR [#7](https://github.com/furkankoykiran/blog/pull/7) in [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
-- **Nov 23** - Opened PR [#6](https://github.com/furkankoykiran/furkankoykiran.github.io/pull/6) in [furkankoykiran/furkankoykiran.github.io](https://github.com/furkankoykiran/furkankoykiran.github.io)
-- **Nov 23** - Starred [MobileFirstLLC/social-media-hacker-list](https://github.com/MobileFirstLLC/social-media-hacker-list)
-- **Nov 23** - Pushed to [furkankoykiran/awesome-trending-repos](https://github.com/furkankoykiran/awesome-trending-repos)
 <!-- ACTIVITY_END -->
 
 ---
