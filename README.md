@@ -157,16 +157,16 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Open-Source Contributions
 
 <!-- CONTRIBUTIONS_START -->
-- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 152.8k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
-- **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 101.3k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
-- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 67.9k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
+- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 153.1k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
+- **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 101.4k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
+- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 68.7k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
 - **[teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py)** ★ 20.4k: [Add notebook metadata export with sources list](https://github.com/teng-lin/notebooklm-py/pull/174)
 - **[keploy/keploy](https://github.com/keploy/keploy)** ★ 20k: [Use-after-close in isGoBinary function](https://github.com/keploy/keploy/pull/3927) · [Close response bodies in MockOutgoing and UpdateMockParams](https://github.com/keploy/keploy/pull/3932)
+- **[ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram)** ★ 6.3k: [Add Telegram Ads MCP](https://github.com/ebertti/awesome-telegram/pull/471)
 - **[Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer)** ★ 3.9k: [Add English README](https://github.com/Mouseww/anything-analyzer/pull/13)
 - **[TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)** ★ 1.2k: [Add Telegram Ads MCP to Marketing, Sales & CRM](https://github.com/TensorBlock/awesome-mcp-servers/pull/6565)
-- **[Rishikant181/Rettiwt-API](https://github.com/Rishikant181/Rettiwt-API)** ★ 905: [Fixed error handling for errors returned with Twitter API 200 OK responses](https://github.com/Rishikant181/Rettiwt-API/pull/797)
 
-**12 merged pull requests across 9 open-source projects.** Full list: [furkankoykiran.com.tr/en/contributions](https://furkankoykiran.com.tr/en/contributions/)
+**13 merged pull requests across 10 open-source projects.** Full list: [furkankoykiran.com.tr/en/contributions](https://furkankoykiran.com.tr/en/contributions/)
 <!-- CONTRIBUTIONS_END -->
 
 ---
@@ -174,6 +174,10 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Recent GitHub Activity
 
 <!-- ACTIVITY_START -->
+- **Nov 30** - Starred [Ylianst/MeshCentral](https://github.com/Ylianst/MeshCentral)
+- **Nov 30** - Starred [millylee/anyrouter-check-in](https://github.com/millylee/anyrouter-check-in)
+- **Nov 30** - Starred [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
+- **Nov 29** - Merged PR [#471](https://github.com/ebertti/awesome-telegram/pull/471) in [ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram)
 - **Nov 29** - Starred [panxunying/ai-coding-welfare](https://github.com/panxunying/ai-coding-welfare)
 - **Nov 29** - Starred [miztertea/nim-proxy](https://github.com/miztertea/nim-proxy)
 - **Nov 29** - Starred [piyush-tyagi-13/llm-keypool](https://github.com/piyush-tyagi-13/llm-keypool)
@@ -190,10 +194,6 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 - **Nov 27** - Starred [Ge0rg3/requests-ip-rotator](https://github.com/Ge0rg3/requests-ip-rotator)
 - **Nov 25** - Starred [1276486/ZERO-X-Bypass-Jailbreak](https://github.com/1276486/ZERO-X-Bypass-Jailbreak)
 - **Nov 25** - Starred [3641397194-wq/gpt6-Astra](https://github.com/3641397194-wq/gpt6-Astra)
-- **Nov 25** - Starred [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context)
-- **Nov 24** - Starred [mddanishyusuf/kurz](https://github.com/mddanishyusuf/kurz)
-- **Nov 23** - Commented on PR [#20258](https://github.com/punkpeye/awesome-mcp-servers/pull/20258#issuecomment-7112836185) in [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
-- **Nov 23** - Starred [5hirish/duct](https://github.com/5hirish/duct)
 <!-- ACTIVITY_END -->
 
 ---
