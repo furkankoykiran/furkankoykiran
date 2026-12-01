@@ -1,0 +1,30 @@
+name: Check profile generator
+
+on:
+  pull_request:
+    paths:
+      - README.md
+      - update-activity.js
+      - tests/**
+      - .github/workflows/**
+  push:
+    branches: [main]
+    paths:
+      - update-activity.js
+      - tests/**
+      - .github/workflows/**
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - run: node --check update-activity.js
+      - run: node --test

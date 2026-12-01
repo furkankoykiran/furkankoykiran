@@ -20,6 +20,7 @@
 
 ## About Me
 
+<!-- ABOUT_START -->
 ```python
 class Developer:
     def __init__(self):
@@ -40,7 +41,7 @@ class Developer:
         return {
             "mcp_servers": ["DevTo-MCP", "OmniWire-MCP", "freqtrade-mcp", "whop-mcp", "upwork-mcp"],
             "ai_agents": ["Quorum", "claude-gemini-gateway", "claude-codex-gateway"],
-            "dev_tools": [".claude", "awesome-trending-repos", "contextify-cli"],
+            "dev_tools": [".claude", "awesome-trending-repos", "fcode", "fsecurity"],
             "trading": ["telegram-wallet-p2p-sdk", "speedapi_lib"],
             "ml": ["ai-face-detector"],
             "productivity": ["Memoryze", "codelyze"],
@@ -48,6 +49,7 @@ class Developer:
 
 me = Developer()
 ```
+<!-- ABOUT_END -->
 
 ---
 
@@ -159,7 +161,7 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 <!-- CONTRIBUTIONS_START -->
 - **[github/spec-kit](https://github.com/github/spec-kit)** ★ 153.1k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
 - **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 101.4k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
-- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 68.7k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
+- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 68.8k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
 - **[teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py)** ★ 20.4k: [Add notebook metadata export with sources list](https://github.com/teng-lin/notebooklm-py/pull/174)
 - **[keploy/keploy](https://github.com/keploy/keploy)** ★ 20k: [Use-after-close in isGoBinary function](https://github.com/keploy/keploy/pull/3927) · [Close response bodies in MockOutgoing and UpdateMockParams](https://github.com/keploy/keploy/pull/3932)
 - **[ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram)** ★ 6.3k: [Add Telegram Ads MCP](https://github.com/ebertti/awesome-telegram/pull/471)
@@ -174,6 +176,11 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Recent GitHub Activity
 
 <!-- ACTIVITY_START -->
+- **Dec 1** - Merged PR [#8](https://github.com/furkankoykiran/furkankoykiran.github.io/pull/8) in [furkankoykiran/furkankoykiran.github.io](https://github.com/furkankoykiran/furkankoykiran.github.io)
+- **Dec 1** - Opened PR [#8](https://github.com/furkankoykiran/furkankoykiran.github.io/pull/8) in [furkankoykiran/furkankoykiran.github.io](https://github.com/furkankoykiran/furkankoykiran.github.io)
+- **Dec 1** - Pushed to [furkankoykiran/fcode](https://github.com/furkankoykiran/fcode)
+- **Nov 30** - Pushed to [furkankoykiran/wavelength](https://github.com/furkankoykiran/wavelength)
+- **Nov 30** - Pushed to [furkankoykiran/Memoryze](https://github.com/furkankoykiran/Memoryze)
 - **Nov 30** - Starred [Ylianst/MeshCentral](https://github.com/Ylianst/MeshCentral)
 - **Nov 30** - Starred [millylee/anyrouter-check-in](https://github.com/millylee/anyrouter-check-in)
 - **Nov 30** - Starred [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
@@ -189,11 +196,6 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 - **Nov 29** - Starred [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api)
 - **Nov 29** - Pushed to [furkankoykiran/telegram-ads-mcp](https://github.com/furkankoykiran/telegram-ads-mcp)
 - **Nov 28** - Starred [QuantumNous/new-api](https://github.com/QuantumNous/new-api)
-- **Nov 28** - Starred [songquanpeng/one-api](https://github.com/songquanpeng/one-api)
-- **Nov 27** - Starred [Temporalitas/ipv6-proxy-server](https://github.com/Temporalitas/ipv6-proxy-server)
-- **Nov 27** - Starred [Ge0rg3/requests-ip-rotator](https://github.com/Ge0rg3/requests-ip-rotator)
-- **Nov 25** - Starred [1276486/ZERO-X-Bypass-Jailbreak](https://github.com/1276486/ZERO-X-Bypass-Jailbreak)
-- **Nov 25** - Starred [3641397194-wq/gpt6-Astra](https://github.com/3641397194-wq/gpt6-Astra)
 <!-- ACTIVITY_END -->
 
 ---
