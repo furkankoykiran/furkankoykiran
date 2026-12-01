@@ -10,6 +10,12 @@ name: Update profile README
 #   visuals          stats cards and contribution snake, pushed to the `output` branch
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - update-activity.js
+      - tests/**
+      - .github/workflows/update-activity.yml
   schedule:
     - cron: '20 5 * * *'  # daily, 05:20 UTC
   workflow_dispatch:
@@ -37,6 +43,9 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: '24'
+
+      - name: Validate the profile generator
+        run: node --test
 
       - name: Update README sections
         run: node update-activity.js

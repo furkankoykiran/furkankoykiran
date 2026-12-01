@@ -3,12 +3,14 @@
  * Refreshes the generated sections of the profile README.
  *
  * Each section lives between `<!-- NAME_START -->` and `<!-- NAME_END -->`:
+ *   ABOUT          curated project groups filtered by current public metadata
  *   ACTIVITY       recent public GitHub events
  *   BLOG           latest posts from the blog feeds
  *   FEATURED       curated projects with live language and star count
  *   CONTRIBUTIONS  merged pull requests to other public projects
  *
- * A section whose source fails keeps its previous content. Requires Node 18+
+ * A section whose source fails keeps its previous content and fails the run.
+ * Requires Node 18+
  * (global fetch). GITHUB_TOKEN is needed for the GraphQL sections.
  */
 
@@ -45,6 +47,16 @@ const ACTIVITY_COUNT = 20;
 const CONTRIB_MIN_STARS = 100;
 const CONTRIB_MAX_REPOS = 8;
 const CONTRIB_PRS_PER_REPO = 2;
+
+/** Human-curated categories; repository visibility is checked on every run. */
+const ABOUT_PROJECTS = {
+  mcp_servers: ['DevTo-MCP', 'OmniWire-MCP', 'freqtrade-mcp', 'whop-mcp', 'upwork-mcp'],
+  ai_agents: ['Quorum', 'claude-gemini-gateway', 'claude-codex-gateway'],
+  dev_tools: ['.claude', 'awesome-trending-repos', 'fcode', 'fsecurity'],
+  trading: ['telegram-wallet-p2p-sdk', 'speedapi_lib'],
+  ml: ['ai-face-detector'],
+  productivity: ['Memoryze', 'codelyze'],
+};
 
 /** Featured projects. `slug` is the portfolio page; language and stars are read live. */
 const FEATURED = [
@@ -163,6 +175,69 @@ async function graphql(query, variables = {}) {
 }
 
 // ---------------------------------------------------------------------------
+// Current public projects, shared by About, Featured and owned activity
+// ---------------------------------------------------------------------------
+
+let publicRepositoriesPromise;
+
+function isPublicProject(repo) {
+  return Boolean(repo && repo.private === false && repo.visibility === 'public'
+    && !repo.archived && !repo.fork
+    && repo.owner?.login?.toLowerCase() === USERNAME.toLowerCase());
+}
+
+/** Enumerate all pages; never rely on a private repository query succeeding. */
+async function loadPublicRepositories() {
+  const repositories = [];
+  for (let page = 1; ; page++) {
+    const response = await request(`https://api.github.com/users/${encodeURIComponent(USERNAME)}/repos?type=owner&sort=full_name&per_page=100&page=${page}`, {
+      headers: githubHeaders(),
+    });
+    const batch = await response.json();
+    if (!Array.isArray(batch)) throw new Error('invalid public repository response');
+    repositories.push(...batch.filter(isPublicProject));
+    if (batch.length < 100) break;
+  }
+  return repositories;
+}
+
+function publicRepositories() {
+  publicRepositoriesPromise ||= loadPublicRepositories();
+  return publicRepositoriesPromise;
+}
+
+/** Preserve personal statements; generate only the project's building() list. */
+function renderAbout(repositories, body) {
+  const available = new Map(repositories.filter(isPublicProject)
+    .map((repo) => [repo.name.toLowerCase(), repo]));
+  const groups = Object.entries(ABOUT_PROJECTS).map(([group, names]) => {
+    const projects = names.map((name) => available.get(name.toLowerCase()))
+      .filter(Boolean).filter((repo) => !isBlocked(repo.name));
+    return projects.length
+      ? `            "${group}": [${projects.map((repo) => JSON.stringify(repo.name)).join(', ')}],`
+      : null;
+  }).filter(Boolean);
+  const pattern = /    def building\(self\):\n        return \{[\s\S]*?\n        \}/g;
+  if ([...body.matchAll(pattern)].length !== 1) throw new Error('About building() template is missing or ambiguous');
+  return body.replace(pattern, `    def building(self):\n        return {\n${groups.join('\n')}\n        }`);
+}
+
+async function buildAbout() {
+  const readme = fs.readFileSync(README_PATH, 'utf8').replace(/\r\n/g, '\n');
+  const match = /<!-- ABOUT_START -->\n([\s\S]*?)\n<!-- ABOUT_END -->/.exec(readme);
+  if (!match) throw new Error('About markers are missing');
+  return renderAbout(await publicRepositories(), match[1]);
+}
+
+function isVisibleEvent(event, available) {
+  if (!event.public || !event.repo?.name) return false;
+  const repo = event.repo.name.toLowerCase();
+  const owner = USERNAME.toLowerCase();
+  if (repo === `${owner}/${owner}`) return false;
+  return !repo.startsWith(`${owner}/`) || available.has(repo);
+}
+
+// ---------------------------------------------------------------------------
 // Recent activity
 // ---------------------------------------------------------------------------
 
@@ -248,11 +323,13 @@ async function buildActivity() {
     headers: githubHeaders(),
   });
   const events = await res.json();
-  const profileRepo = `${USERNAME}/${USERNAME}`.toLowerCase();
+  if (!Array.isArray(events)) throw new Error('invalid public events response');
+  const available = new Set((await publicRepositories())
+    .map((repo) => `${USERNAME}/${repo.name}`.toLowerCase()));
 
   const lines = [...new Set(events
-    // A personal token also returns events from private repositories; drop them.
-    .filter((event) => event.public && event.repo && event.repo.name.toLowerCase() !== profileRepo)
+    // An event can remain public after its repository becomes private or archived.
+    .filter((event) => isVisibleEvent(event, available))
     .sort((a, b) => new Date(b.created_at) - new Date(a.created_at))
     .filter((event) => !isBlocked(event.repo.name))
     .map(formatEvent)
@@ -341,24 +418,24 @@ async function buildBlog() {
  * @returns {Promise<string>}
  */
 async function buildFeatured() {
-  const fields = 'url isPrivate stargazerCount primaryLanguage { name }';
-  const query = `{ ${FEATURED.map((project, i) =>
-    `r${i}: repository(owner: "${USERNAME}", name: "${project.repo}") { ${fields} }`).join(' ')} }`;
-  const data = await graphql(query);
+  return renderFeatured(await publicRepositories());
+}
 
-  const lines = FEATURED.map((project, i) => {
-    const repo = data[`r${i}`];
-    if (!repo || repo.isPrivate || isBlocked(project.repo, project.blurb)) return null;
+function renderFeatured(repositories) {
+  const available = new Map(repositories.filter(isPublicProject)
+    .map((repo) => [repo.name.toLowerCase(), repo]));
+  const lines = FEATURED.map((project) => {
+    const repo = available.get(project.repo.toLowerCase());
+    if (!repo || isBlocked(project.repo, project.blurb)) return null;
     const meta = [
-      repo.primaryLanguage && repo.primaryLanguage.name,
-      repo.stargazerCount ? `★ ${formatStars(repo.stargazerCount)}` : null,
+      repo.language,
+      repo.stargazers_count ? `★ ${formatStars(repo.stargazers_count)}` : null,
     ].filter(Boolean).join(' · ');
     const details = `${PORTFOLIO_URL}/en/projects/${project.slug}/`;
-    return `- **[${project.label || project.repo}](${repo.url})**${meta ? ` (${meta})` : ''}: ${project.blurb} [Details →](${details})`;
+    return `- **[${project.label || project.repo}](${repo.html_url})**${meta ? ` (${meta})` : ''}: ${project.blurb} [Details →](${details})`;
   }).filter(Boolean);
 
-  if (lines.length === 0) throw new Error('no featured repository resolved');
-  return lines.join('\n');
+  return lines.join('\n') || 'No active public projects are currently featured.';
 }
 
 const MERGED_PRS_QUERY = `query($q: String!, $cursor: String) {
@@ -415,7 +492,7 @@ async function buildContributions() {
 
 /**
  * Replaces the text between `<!-- NAME_START -->` and `<!-- NAME_END -->`.
- * Returns the README unchanged when the markers are missing.
+ * Missing or repeated markers fail the run instead of silently leaving stale data.
  * @param {string} readme
  * @param {string} name
  * @param {string} body
@@ -426,14 +503,15 @@ function replaceSection(readme, name, body) {
   const end = `<!-- ${name}_END -->`;
   const i = readme.indexOf(start);
   const j = readme.indexOf(end);
-  if (i === -1 || j < i) {
-    console.warn(`${name}: markers not found in README.md, skipped`);
-    return readme;
+  if (i === -1 || j < i || readme.indexOf(start, i + start.length) !== -1
+    || readme.indexOf(end, j + end.length) !== -1) {
+    throw new Error(`${name}: markers are missing or ambiguous in README.md`);
   }
   return `${readme.slice(0, i)}${start}\n${body}\n${end}${readme.slice(j + end.length)}`;
 }
 
 const SECTIONS = [
+  ['ABOUT', buildAbout],
   ['ACTIVITY', buildActivity],
   ['BLOG', buildBlog],
   ['FEATURED', buildFeatured],
@@ -443,16 +521,23 @@ const SECTIONS = [
 async function main() {
   const original = fs.readFileSync(README_PATH, 'utf8');
   let readme = original;
+  let failures = 0;
 
   for (const [name, build] of SECTIONS) {
     try {
       readme = replaceSection(readme, name, await build());
       console.log(`${name}: updated`);
     } catch (err) {
+      failures++;
       console.warn(`${name}: kept previous content (${err.message})`);
     }
   }
 
+  if (failures) {
+    console.error(`${failures} section(s) failed; nothing written.`);
+    process.exitCode = 1;
+    return;
+  }
   if (isBlocked(readme)) {
     console.error('README would contain a blocked name; nothing written.');
     process.exitCode = 1;
@@ -473,4 +558,7 @@ if (require.main === module) {
   });
 }
 
-module.exports = { formatEvent, parseFeed, isBlocked, replaceSection };
+module.exports = {
+  formatEvent, parseFeed, isBlocked, replaceSection,
+  renderAbout, renderFeatured, isVisibleEvent, loadPublicRepositories,
+};
