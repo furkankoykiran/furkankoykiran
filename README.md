@@ -159,9 +159,9 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Open-Source Contributions
 
 <!-- CONTRIBUTIONS_START -->
-- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 154.5k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
-- **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 102.1k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
-- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 71.9k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
+- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 154.8k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
+- **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 102.2k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
+- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 72.2k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
 - **[teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py)** ★ 20.5k: [Add notebook metadata export with sources list](https://github.com/teng-lin/notebooklm-py/pull/174)
 - **[keploy/keploy](https://github.com/keploy/keploy)** ★ 20.2k: [Use-after-close in isGoBinary function](https://github.com/keploy/keploy/pull/3927) · [Close response bodies in MockOutgoing and UpdateMockParams](https://github.com/keploy/keploy/pull/3932)
 - **[ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram)** ★ 6.3k: [Add Telegram Ads MCP](https://github.com/ebertti/awesome-telegram/pull/471)
@@ -176,6 +176,11 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Recent GitHub Activity
 
 <!-- ACTIVITY_START -->
+- **Dec 9** - Starred [NVlabs/nanolize](https://github.com/NVlabs/nanolize)
+- **Dec 9** - Starred [righrasliastif1987/quadsmith](https://github.com/righrasliastif1987/quadsmith)
+- **Dec 9** - Starred [datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic)
+- **Dec 9** - Starred [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)
+- **Dec 9** - Starred [YannisKiefer/dark-psychology-skills](https://github.com/YannisKiefer/dark-psychology-skills)
 - **Dec 5** - Starred [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)
 - **Dec 4** - Starred [browser-act/skills](https://github.com/browser-act/skills)
 - **Dec 4** - Starred [browserbase/stagehand](https://github.com/browserbase/stagehand)
@@ -191,11 +196,6 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 - **Dec 1** - Pushed to [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
 - **Dec 1** - Pushed to [furkankoykiran/fsecurity](https://github.com/furkankoykiran/fsecurity)
 - **Dec 1** - Pushed to [furkankoykiran/fcode](https://github.com/furkankoykiran/fcode)
-- **Nov 30** - Pushed to [furkankoykiran/wavelength](https://github.com/furkankoykiran/wavelength)
-- **Nov 30** - Pushed to [furkankoykiran/hues-and-cues](https://github.com/furkankoykiran/hues-and-cues)
-- **Nov 30** - Pushed to [furkankoykiran/awesome-trending-repos](https://github.com/furkankoykiran/awesome-trending-repos)
-- **Nov 30** - Pushed to [furkankoykiran/Memoryze](https://github.com/furkankoykiran/Memoryze)
-- **Nov 30** - Starred [Ylianst/MeshCentral](https://github.com/Ylianst/MeshCentral)
 <!-- ACTIVITY_END -->
 
 ---
