@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Furkan K&#246;yk&#305;ran&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 95, Total Commits  : 2506, Total PRs: 229, Total Issues: 44, Contributed to (last year): 30</desc>
+        <desc id="descId">Total Stars Earned: 95, Total Commits  : 2508, Total PRs: 229, Total Issues: 44, Contributed to (last year): 30</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 67.97428878736248;
+        stroke-dashoffset: 67.96407323388429;
       }
     }
   
