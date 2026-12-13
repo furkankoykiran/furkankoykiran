@@ -159,9 +159,9 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Open-Source Contributions
 
 <!-- CONTRIBUTIONS_START -->
-- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 155.3k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
+- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 155.4k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
 - **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 102.4k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
-- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 72.9k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
+- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 73.2k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
 - **[teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py)** ★ 20.6k: [Add notebook metadata export with sources list](https://github.com/teng-lin/notebooklm-py/pull/174)
 - **[keploy/keploy](https://github.com/keploy/keploy)** ★ 20.2k: [Use-after-close in isGoBinary function](https://github.com/keploy/keploy/pull/3927) · [Close response bodies in MockOutgoing and UpdateMockParams](https://github.com/keploy/keploy/pull/3932)
 - **[ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram)** ★ 6.3k: [Add Telegram Ads MCP](https://github.com/ebertti/awesome-telegram/pull/471)
@@ -176,6 +176,12 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Recent GitHub Activity
 
 <!-- ACTIVITY_START -->
+- **Dec 13** - Commented on issue [#48747](https://github.com/microsoft/PowerToys/issues/48747#issuecomment-7678190681) in [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
+- **Dec 13** - Commented on issue [#46805](https://github.com/microsoft/PowerToys/issues/46805#issuecomment-7678184723) in [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
+- **Dec 13** - Commented on issue [#48125](https://github.com/microsoft/PowerToys/issues/48125#issuecomment-7678181832) in [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
+- **Dec 13** - Opened PR [#45](https://github.com/kazcfz/Copy-n-Paste/pull/45) in [kazcfz/Copy-n-Paste](https://github.com/kazcfz/Copy-n-Paste)
+- **Dec 13** - Forked [kazcfz/Copy-n-Paste](https://github.com/kazcfz/Copy-n-Paste)
+- **Dec 13** - Forked [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
 - **Dec 12** - Starred [elbwalker/walkerOS](https://github.com/elbwalker/walkerOS)
 - **Dec 10** - Starred [WordPress/mcp-adapter](https://github.com/WordPress/mcp-adapter)
 - **Dec 10** - Starred [0xHayd3n/cPanel-MCP-Server](https://github.com/0xHayd3n/cPanel-MCP-Server)
@@ -190,12 +196,6 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 - **Dec 4** - Starred [realMisakaMikoto/dsh-purge](https://github.com/realMisakaMikoto/dsh-purge)
 - **Dec 2** - Pushed to [furkankoykiran/telegram-ads-mcp](https://github.com/furkankoykiran/telegram-ads-mcp)
 - **Dec 1** - Starred [fabacab/awesome-cybersecurity-blueteam](https://github.com/fabacab/awesome-cybersecurity-blueteam)
-- **Dec 1** - Pushed to [furkankoykiran/furkankoykiran.github.io](https://github.com/furkankoykiran/furkankoykiran.github.io)
-- **Dec 1** - Merged PR [#9](https://github.com/furkankoykiran/furkankoykiran.github.io/pull/9) in [furkankoykiran/furkankoykiran.github.io](https://github.com/furkankoykiran/furkankoykiran.github.io)
-- **Dec 1** - Opened PR [#9](https://github.com/furkankoykiran/furkankoykiran.github.io/pull/9) in [furkankoykiran/furkankoykiran.github.io](https://github.com/furkankoykiran/furkankoykiran.github.io)
-- **Dec 1** - Merged PR [#8](https://github.com/furkankoykiran/furkankoykiran.github.io/pull/8) in [furkankoykiran/furkankoykiran.github.io](https://github.com/furkankoykiran/furkankoykiran.github.io)
-- **Dec 1** - Opened PR [#8](https://github.com/furkankoykiran/furkankoykiran.github.io/pull/8) in [furkankoykiran/furkankoykiran.github.io](https://github.com/furkankoykiran/furkankoykiran.github.io)
-- **Dec 1** - Pushed to [furkankoykiran/upwork-mcp](https://github.com/furkankoykiran/upwork-mcp)
 <!-- ACTIVITY_END -->
 
 ---
