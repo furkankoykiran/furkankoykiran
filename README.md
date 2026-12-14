@@ -41,7 +41,7 @@ class Developer:
         return {
             "mcp_servers": ["DevTo-MCP", "OmniWire-MCP", "freqtrade-mcp", "whop-mcp", "upwork-mcp"],
             "ai_agents": ["Quorum", "claude-gemini-gateway", "claude-codex-gateway"],
-            "dev_tools": [".claude", "awesome-trending-repos", "fcode", "fsecurity"],
+            "dev_tools": [".claude", "awesome-trending-repos", "fsecurity"],
             "trading": ["telegram-wallet-p2p-sdk", "speedapi_lib"],
             "ml": ["ai-face-detector"],
             "productivity": ["Memoryze", "codelyze"],
@@ -147,7 +147,7 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 - **[freqtrade-mcp](https://github.com/furkankoykiran/freqtrade-mcp)** (TypeScript · ★ 2): Lets AI agents query and control a Freqtrade trading bot through its REST API. [Details →](https://furkankoykiran.com.tr/en/projects/freqtrade-mcp/)
 - **[OmniWire-MCP](https://github.com/furkankoykiran/OmniWire-MCP)** (TypeScript · ★ 6): Fault-tolerant news MCP server that normalises RSS, Atom, JSON and HTML feeds behind circuit breakers. [Details →](https://furkankoykiran.com.tr/en/projects/omniwire-mcp/)
 - **[claude-code-toolkit](https://github.com/furkankoykiran/.claude)** (TypeScript · ★ 5): One-command, reproducible Claude Code setup; every skill is pinned to a reviewed commit. [Details →](https://furkankoykiran.com.tr/en/projects/claude/)
-- **[awesome-trending-repos](https://github.com/furkankoykiran/awesome-trending-repos)** (JavaScript · ★ 23): Daily curated list of trending GitHub repositories with a live dashboard, run entirely on GitHub Actions. [Details →](https://furkankoykiran.com.tr/en/projects/awesome-trending-repos/)
+- **[awesome-trending-repos](https://github.com/furkankoykiran/awesome-trending-repos)** (JavaScript · ★ 24): Daily curated list of trending GitHub repositories with a live dashboard, run entirely on GitHub Actions. [Details →](https://furkankoykiran.com.tr/en/projects/awesome-trending-repos/)
 - **[Quorum](https://github.com/furkankoykiran/Quorum)** (Python · ★ 1): Multi-agent trading committee: agents debate and vote on every trade, with Shapley-based profit attribution. [Details →](https://furkankoykiran.com.tr/en/projects/quorum/)
 - **[telegram-wallet-p2p-sdk](https://github.com/furkankoykiran/telegram-wallet-p2p-sdk)** (Python · ★ 7): Python, Node.js and MCP clients for the Telegram Wallet P2P market: listings, best prices and spread analytics. [Details →](https://furkankoykiran.com.tr/en/projects/telegram-wallet-p2p-sdk/)
 - **[ai-face-detector](https://github.com/furkankoykiran/ai-face-detector)** (Python · ★ 5): MobileNetV2 transfer-learning model that tells AI-generated faces from real ones, served with FastAPI. [Details →](https://furkankoykiran.com.tr/en/projects/ai-face-detector/)
@@ -159,14 +159,14 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Open-Source Contributions
 
 <!-- CONTRIBUTIONS_START -->
-- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 155.4k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
-- **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 102.4k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
-- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 73.2k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
+- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 155.6k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
+- **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 102.5k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
+- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 73.5k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
 - **[teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py)** ★ 20.6k: [Add notebook metadata export with sources list](https://github.com/teng-lin/notebooklm-py/pull/174)
 - **[keploy/keploy](https://github.com/keploy/keploy)** ★ 20.2k: [Use-after-close in isGoBinary function](https://github.com/keploy/keploy/pull/3927) · [Close response bodies in MockOutgoing and UpdateMockParams](https://github.com/keploy/keploy/pull/3932)
 - **[ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram)** ★ 6.3k: [Add Telegram Ads MCP](https://github.com/ebertti/awesome-telegram/pull/471)
 - **[Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer)** ★ 4k: [Add English README](https://github.com/Mouseww/anything-analyzer/pull/13)
-- **[TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)** ★ 1.3k: [Add Telegram Ads MCP to Marketing, Sales & CRM](https://github.com/TensorBlock/awesome-mcp-servers/pull/6565)
+- **[TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)** ★ 1.4k: [Add Telegram Ads MCP to Marketing, Sales & CRM](https://github.com/TensorBlock/awesome-mcp-servers/pull/6565)
 
 **13 merged pull requests across 10 open-source projects.** Full list: [furkankoykiran.com.tr/en/contributions](https://furkankoykiran.com.tr/en/contributions/)
 <!-- CONTRIBUTIONS_END -->
@@ -176,26 +176,26 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Recent GitHub Activity
 
 <!-- ACTIVITY_START -->
+- **Dec 14** - Starred [microsoft/mcp](https://github.com/microsoft/mcp)
+- **Dec 14** - Starred [irraz/vulnerator-ai](https://github.com/irraz/vulnerator-ai)
+- **Dec 14** - Opened PR [#70793](https://github.com/anomalyco/opencode/pull/70793) in [anomalyco/opencode](https://github.com/anomalyco/opencode)
+- **Dec 14** - Pushed to [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
+- **Dec 14** - Merged PR [#13](https://github.com/furkankoykiran/blog/pull/13) in [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
+- **Dec 14** - Opened PR [#13](https://github.com/furkankoykiran/blog/pull/13) in [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
+- **Dec 14** - Pushed to [furkankoykiran/furkankoykiran.github.io](https://github.com/furkankoykiran/furkankoykiran.github.io)
+- **Dec 14** - Merged PR [#11](https://github.com/furkankoykiran/furkankoykiran.github.io/pull/11) in [furkankoykiran/furkankoykiran.github.io](https://github.com/furkankoykiran/furkankoykiran.github.io)
+- **Dec 14** - Opened PR [#11](https://github.com/furkankoykiran/furkankoykiran.github.io/pull/11) in [furkankoykiran/furkankoykiran.github.io](https://github.com/furkankoykiran/furkankoykiran.github.io)
+- **Dec 14** - Forked [anomalyco/opencode](https://github.com/anomalyco/opencode)
+- **Dec 14** - Pushed to [furkankoykiran/telegram-ads-mcp](https://github.com/furkankoykiran/telegram-ads-mcp)
 - **Dec 13** - Commented on issue [#48747](https://github.com/microsoft/PowerToys/issues/48747#issuecomment-7678190681) in [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
 - **Dec 13** - Commented on issue [#46805](https://github.com/microsoft/PowerToys/issues/46805#issuecomment-7678184723) in [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
 - **Dec 13** - Commented on issue [#48125](https://github.com/microsoft/PowerToys/issues/48125#issuecomment-7678181832) in [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
 - **Dec 13** - Opened PR [#45](https://github.com/kazcfz/Copy-n-Paste/pull/45) in [kazcfz/Copy-n-Paste](https://github.com/kazcfz/Copy-n-Paste)
 - **Dec 13** - Forked [kazcfz/Copy-n-Paste](https://github.com/kazcfz/Copy-n-Paste)
 - **Dec 13** - Forked [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
+- **Dec 13** - Pushed to [furkankoykiran/telegram-ads-mcp](https://github.com/furkankoykiran/telegram-ads-mcp)
 - **Dec 12** - Starred [elbwalker/walkerOS](https://github.com/elbwalker/walkerOS)
 - **Dec 10** - Starred [WordPress/mcp-adapter](https://github.com/WordPress/mcp-adapter)
-- **Dec 10** - Starred [0xHayd3n/cPanel-MCP-Server](https://github.com/0xHayd3n/cPanel-MCP-Server)
-- **Dec 9** - Starred [NVlabs/nanolize](https://github.com/NVlabs/nanolize)
-- **Dec 9** - Starred [righrasliastif1987/quadsmith](https://github.com/righrasliastif1987/quadsmith)
-- **Dec 9** - Starred [datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic)
-- **Dec 9** - Starred [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)
-- **Dec 9** - Starred [YannisKiefer/dark-psychology-skills](https://github.com/YannisKiefer/dark-psychology-skills)
-- **Dec 5** - Starred [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)
-- **Dec 4** - Starred [browser-act/skills](https://github.com/browser-act/skills)
-- **Dec 4** - Starred [browserbase/stagehand](https://github.com/browserbase/stagehand)
-- **Dec 4** - Starred [realMisakaMikoto/dsh-purge](https://github.com/realMisakaMikoto/dsh-purge)
-- **Dec 2** - Pushed to [furkankoykiran/telegram-ads-mcp](https://github.com/furkankoykiran/telegram-ads-mcp)
-- **Dec 1** - Starred [fabacab/awesome-cybersecurity-blueteam](https://github.com/fabacab/awesome-cybersecurity-blueteam)
 <!-- ACTIVITY_END -->
 
 ---
@@ -203,11 +203,11 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Latest Blog Posts
 
 <!-- BLOG_START -->
+- [Why IExplorerCommand Menus Miss Windows File Dialogs](https://blog.furkankoykiran.com.tr/en/posts/windows-file-dialogs-context-menu/) (Dec 13, 2026)
 - [GitHub Actions Self-Hosted Runner on Linux: Setup Guide](https://blog.furkankoykiran.com.tr/en/posts/github-actions-self-hosted-runner/) (May 6, 2026)
 - [freqtrade-mcp: An MCP Server for Your Freqtrade Bot](https://blog.furkankoykiran.com.tr/en/posts/freqtrade-mcp-server/) (Apr 4, 2026)
 - [awesome-trending-repos: Tracking GitHub Trending Daily](https://blog.furkankoykiran.com.tr/en/posts/awesome-trending-repos-web/) (Mar 27, 2026)
 - [CLI-Anything Browser Harness: My First MCP Backend PR](https://blog.furkankoykiran.com.tr/en/posts/cli-anything-browser-automation-contribution/) (Mar 22, 2026)
-- [Keploy Contribution: Go defer and HTTP Body Leaks](https://blog.furkankoykiran.com.tr/en/posts/my-open-source-contribution-keploy/) (Mar 20, 2026)
 <!-- BLOG_END -->
 
 <div align="center">
