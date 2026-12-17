@@ -159,12 +159,12 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Open-Source Contributions
 
 <!-- CONTRIBUTIONS_START -->
-- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 155.8k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
+- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 156k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
 - **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 102.7k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
-- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 74.1k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
+- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 74.3k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
 - **[teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py)** ★ 20.6k: [Add notebook metadata export with sources list](https://github.com/teng-lin/notebooklm-py/pull/174)
 - **[keploy/keploy](https://github.com/keploy/keploy)** ★ 20.3k: [Use-after-close in isGoBinary function](https://github.com/keploy/keploy/pull/3927) · [Close response bodies in MockOutgoing and UpdateMockParams](https://github.com/keploy/keploy/pull/3932)
-- **[ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram)** ★ 6.3k: [Add Telegram Ads MCP](https://github.com/ebertti/awesome-telegram/pull/471)
+- **[ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram)** ★ 6.4k: [Add Telegram Ads MCP](https://github.com/ebertti/awesome-telegram/pull/471)
 - **[Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer)** ★ 4k: [Add English README](https://github.com/Mouseww/anything-analyzer/pull/13)
 - **[TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)** ★ 1.4k: [Add Telegram Ads MCP to Marketing, Sales & CRM](https://github.com/TensorBlock/awesome-mcp-servers/pull/6565)
 
@@ -176,6 +176,7 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Recent GitHub Activity
 
 <!-- ACTIVITY_START -->
+- **Dec 17** - Starred [tw93/Pake](https://github.com/tw93/Pake)
 - **Dec 14** - Pushed to [furkankoykiran/upwork-mcp](https://github.com/furkankoykiran/upwork-mcp)
 - **Dec 14** - Starred [microsoft/mcp](https://github.com/microsoft/mcp)
 - **Dec 14** - Starred [irraz/vulnerator-ai](https://github.com/irraz/vulnerator-ai)
@@ -195,7 +196,6 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 - **Dec 13** - Forked [kazcfz/Copy-n-Paste](https://github.com/kazcfz/Copy-n-Paste)
 - **Dec 13** - Forked [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
 - **Dec 13** - Pushed to [furkankoykiran/telegram-ads-mcp](https://github.com/furkankoykiran/telegram-ads-mcp)
-- **Dec 12** - Starred [elbwalker/walkerOS](https://github.com/elbwalker/walkerOS)
 <!-- ACTIVITY_END -->
 
 ---
