@@ -159,9 +159,9 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Open-Source Contributions
 
 <!-- CONTRIBUTIONS_START -->
-- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 156k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
-- **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 102.7k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
-- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 74.3k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
+- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 156.1k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
+- **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 102.8k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
+- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 74.5k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
 - **[teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py)** ★ 20.6k: [Add notebook metadata export with sources list](https://github.com/teng-lin/notebooklm-py/pull/174)
 - **[keploy/keploy](https://github.com/keploy/keploy)** ★ 20.3k: [Use-after-close in isGoBinary function](https://github.com/keploy/keploy/pull/3927) · [Close response bodies in MockOutgoing and UpdateMockParams](https://github.com/keploy/keploy/pull/3932)
 - **[ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram)** ★ 6.4k: [Add Telegram Ads MCP](https://github.com/ebertti/awesome-telegram/pull/471)
@@ -176,26 +176,26 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Recent GitHub Activity
 
 <!-- ACTIVITY_START -->
+- **Dec 18** - Merged PR [#9](https://github.com/ftooling/fcode/pull/9) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 18** - Opened PR [#9](https://github.com/ftooling/fcode/pull/9) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 18** - Merged PR [#8](https://github.com/ftooling/fcode/pull/8) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 18** - Opened PR [#8](https://github.com/ftooling/fcode/pull/8) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 18** - Pushed to [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 18** - Merged PR [#7](https://github.com/ftooling/fcode/pull/7) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 18** - Opened PR [#7](https://github.com/ftooling/fcode/pull/7) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 18** - Merged PR [#6](https://github.com/ftooling/fcode/pull/6) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 18** - Opened PR [#6](https://github.com/ftooling/fcode/pull/6) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 18** - Merged PR [#5](https://github.com/ftooling/fcode/pull/5) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 18** - Opened PR [#5](https://github.com/ftooling/fcode/pull/5) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 18** - Merged PR [#4](https://github.com/ftooling/fcode/pull/4) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 18** - Opened PR [#4](https://github.com/ftooling/fcode/pull/4) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 18** - Merged PR [#1](https://github.com/ftooling/fcode/pull/1) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 17** - Opened PR [#1](https://github.com/ftooling/fcode/pull/1) in [ftooling/fcode](https://github.com/ftooling/fcode)
 - **Dec 17** - Starred [tw93/Pake](https://github.com/tw93/Pake)
 - **Dec 14** - Pushed to [furkankoykiran/upwork-mcp](https://github.com/furkankoykiran/upwork-mcp)
 - **Dec 14** - Starred [microsoft/mcp](https://github.com/microsoft/mcp)
 - **Dec 14** - Starred [irraz/vulnerator-ai](https://github.com/irraz/vulnerator-ai)
 - **Dec 14** - Opened PR [#70793](https://github.com/anomalyco/opencode/pull/70793) in [anomalyco/opencode](https://github.com/anomalyco/opencode)
-- **Dec 14** - Pushed to [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
-- **Dec 14** - Merged PR [#13](https://github.com/furkankoykiran/blog/pull/13) in [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
-- **Dec 14** - Opened PR [#13](https://github.com/furkankoykiran/blog/pull/13) in [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
-- **Dec 14** - Pushed to [furkankoykiran/furkankoykiran.github.io](https://github.com/furkankoykiran/furkankoykiran.github.io)
-- **Dec 14** - Merged PR [#11](https://github.com/furkankoykiran/furkankoykiran.github.io/pull/11) in [furkankoykiran/furkankoykiran.github.io](https://github.com/furkankoykiran/furkankoykiran.github.io)
-- **Dec 14** - Opened PR [#11](https://github.com/furkankoykiran/furkankoykiran.github.io/pull/11) in [furkankoykiran/furkankoykiran.github.io](https://github.com/furkankoykiran/furkankoykiran.github.io)
-- **Dec 14** - Forked [anomalyco/opencode](https://github.com/anomalyco/opencode)
-- **Dec 14** - Pushed to [furkankoykiran/telegram-ads-mcp](https://github.com/furkankoykiran/telegram-ads-mcp)
-- **Dec 13** - Commented on issue [#48747](https://github.com/microsoft/PowerToys/issues/48747#issuecomment-7678190681) in [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
-- **Dec 13** - Commented on issue [#46805](https://github.com/microsoft/PowerToys/issues/46805#issuecomment-7678184723) in [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
-- **Dec 13** - Commented on issue [#48125](https://github.com/microsoft/PowerToys/issues/48125#issuecomment-7678181832) in [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
-- **Dec 13** - Opened PR [#45](https://github.com/kazcfz/Copy-n-Paste/pull/45) in [kazcfz/Copy-n-Paste](https://github.com/kazcfz/Copy-n-Paste)
-- **Dec 13** - Forked [kazcfz/Copy-n-Paste](https://github.com/kazcfz/Copy-n-Paste)
-- **Dec 13** - Forked [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
-- **Dec 13** - Pushed to [furkankoykiran/telegram-ads-mcp](https://github.com/furkankoykiran/telegram-ads-mcp)
 <!-- ACTIVITY_END -->
 
 ---
