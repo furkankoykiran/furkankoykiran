@@ -147,7 +147,7 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 - **[freqtrade-mcp](https://github.com/furkankoykiran/freqtrade-mcp)** (TypeScript · ★ 2): Lets AI agents query and control a Freqtrade trading bot through its REST API. [Details →](https://furkankoykiran.com.tr/en/projects/freqtrade-mcp/)
 - **[OmniWire-MCP](https://github.com/furkankoykiran/OmniWire-MCP)** (TypeScript · ★ 6): Fault-tolerant news MCP server that normalises RSS, Atom, JSON and HTML feeds behind circuit breakers. [Details →](https://furkankoykiran.com.tr/en/projects/omniwire-mcp/)
 - **[claude-code-toolkit](https://github.com/furkankoykiran/.claude)** (TypeScript · ★ 5): One-command, reproducible Claude Code setup; every skill is pinned to a reviewed commit. [Details →](https://furkankoykiran.com.tr/en/projects/claude/)
-- **[awesome-trending-repos](https://github.com/furkankoykiran/awesome-trending-repos)** (JavaScript · ★ 24): Daily curated list of trending GitHub repositories with a live dashboard, run entirely on GitHub Actions. [Details →](https://furkankoykiran.com.tr/en/projects/awesome-trending-repos/)
+- **[awesome-trending-repos](https://github.com/furkankoykiran/awesome-trending-repos)** (JavaScript · ★ 25): Daily curated list of trending GitHub repositories with a live dashboard, run entirely on GitHub Actions. [Details →](https://furkankoykiran.com.tr/en/projects/awesome-trending-repos/)
 - **[Quorum](https://github.com/furkankoykiran/Quorum)** (Python · ★ 1): Multi-agent trading committee: agents debate and vote on every trade, with Shapley-based profit attribution. [Details →](https://furkankoykiran.com.tr/en/projects/quorum/)
 - **[telegram-wallet-p2p-sdk](https://github.com/furkankoykiran/telegram-wallet-p2p-sdk)** (Python · ★ 7): Python, Node.js and MCP clients for the Telegram Wallet P2P market: listings, best prices and spread analytics. [Details →](https://furkankoykiran.com.tr/en/projects/telegram-wallet-p2p-sdk/)
 - **[ai-face-detector](https://github.com/furkankoykiran/ai-face-detector)** (Python · ★ 5): MobileNetV2 transfer-learning model that tells AI-generated faces from real ones, served with FastAPI. [Details →](https://furkankoykiran.com.tr/en/projects/ai-face-detector/)
@@ -159,16 +159,16 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Open-Source Contributions
 
 <!-- CONTRIBUTIONS_START -->
-- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 156.3k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
+- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 156.4k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
 - **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 103k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
-- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 74.9k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
+- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 75.1k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
 - **[teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py)** ★ 20.6k: [Add notebook metadata export with sources list](https://github.com/teng-lin/notebooklm-py/pull/174)
-- **[keploy/keploy](https://github.com/keploy/keploy)** ★ 20.3k: [Use-after-close in isGoBinary function](https://github.com/keploy/keploy/pull/3927) · [Close response bodies in MockOutgoing and UpdateMockParams](https://github.com/keploy/keploy/pull/3932)
+- **[keploy/keploy](https://github.com/keploy/keploy)** ★ 20.4k: [Use-after-close in isGoBinary function](https://github.com/keploy/keploy/pull/3927) · [Close response bodies in MockOutgoing and UpdateMockParams](https://github.com/keploy/keploy/pull/3932)
 - **[ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram)** ★ 6.4k: [Add Telegram Ads MCP](https://github.com/ebertti/awesome-telegram/pull/471)
 - **[Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer)** ★ 4k: [Add English README](https://github.com/Mouseww/anything-analyzer/pull/13)
-- **[TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)** ★ 1.4k: [Add Telegram Ads MCP to Marketing, Sales & CRM](https://github.com/TensorBlock/awesome-mcp-servers/pull/6565)
+- **[TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)** ★ 1.5k: [Add Telegram Ads MCP to Marketing, Sales & CRM](https://github.com/TensorBlock/awesome-mcp-servers/pull/6565)
 
-**27 merged pull requests across 11 open-source projects.** Full list: [furkankoykiran.com.tr/en/contributions](https://furkankoykiran.com.tr/en/contributions/)
+**31 merged pull requests across 11 open-source projects.** Full list: [furkankoykiran.com.tr/en/contributions](https://furkankoykiran.com.tr/en/contributions/)
 <!-- CONTRIBUTIONS_END -->
 
 ---
@@ -176,26 +176,26 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Recent GitHub Activity
 
 <!-- ACTIVITY_START -->
-- **Dec 20** - Opened PR [#1](https://github.com/ftooling/brand/pull/1) in [ftooling/brand](https://github.com/ftooling/brand)
-- **Dec 20** - Opened PR [#1](https://github.com/ftooling/.github/pull/1) in [ftooling/.github](https://github.com/ftooling/.github)
-- **Dec 19** - Opened PR [#17](https://github.com/ftooling/fcode/pull/17) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 19** - Opened PR [#1](https://github.com/ftooling/ftooling.github.io/pull/1) in [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
-- **Dec 19** - Pushed to [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 19** - Merged PR [#16](https://github.com/ftooling/fcode/pull/16) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 19** - Opened PR [#16](https://github.com/ftooling/fcode/pull/16) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 19** - Merged PR [#15](https://github.com/ftooling/fcode/pull/15) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 19** - Opened PR [#15](https://github.com/ftooling/fcode/pull/15) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 19** - Merged PR [#14](https://github.com/ftooling/fcode/pull/14) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 19** - Opened PR [#14](https://github.com/ftooling/fcode/pull/14) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 19** - Merged PR [#13](https://github.com/ftooling/fcode/pull/13) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 19** - Opened PR [#13](https://github.com/ftooling/fcode/pull/13) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 18** - Merged PR [#12](https://github.com/ftooling/fcode/pull/12) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 18** - Opened PR [#12](https://github.com/ftooling/fcode/pull/12) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 18** - Pushed to [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 18** - Merged PR [#11](https://github.com/ftooling/fcode/pull/11) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 18** - Opened PR [#11](https://github.com/ftooling/fcode/pull/11) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 18** - Merged PR [#10](https://github.com/ftooling/fcode/pull/10) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 18** - Opened PR [#10](https://github.com/ftooling/fcode/pull/10) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 21** - Closed issue [#18](https://github.com/ftooling/fcode/issues/18) in [ftooling/fcode](https://github.com/ftooling/fcode): [bug]:  Custom provider not work in Fcode Desktop
+- **Dec 21** - Commented on PR [#20](https://github.com/ftooling/fcode/pull/20#issuecomment-7897918392) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 21** - Commented on issue [#18](https://github.com/ftooling/fcode/issues/18#issuecomment-7897918369) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 21** - Merged PR [#23](https://github.com/ftooling/fcode/pull/23) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 21** - Opened PR [#23](https://github.com/ftooling/fcode/pull/23) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 21** - Merged PR [#21](https://github.com/ftooling/fcode/pull/21) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 21** - Opened PR [#21](https://github.com/ftooling/fcode/pull/21) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 21** - Merged PR [#2](https://github.com/ftooling/.github/pull/2) in [ftooling/.github](https://github.com/ftooling/.github)
+- **Dec 20** - Opened PR [#2](https://github.com/ftooling/.github/pull/2) in [ftooling/.github](https://github.com/ftooling/.github)
+- **Dec 20** - Reviewed PR [#20](https://github.com/ftooling/fcode/pull/20#pullrequestreview-6432053859) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 20** - Commented on PR [#20](https://github.com/ftooling/fcode/pull/20#issuecomment-7892767407) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 20** - Starred [obsidianmd/obsidian-clipper](https://github.com/obsidianmd/obsidian-clipper)
+- **Dec 20** - Merged PR [#19](https://github.com/ftooling/fcode/pull/19) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 20** - Pushed to [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 20** - Opened PR [#19](https://github.com/ftooling/fcode/pull/19) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 20** - Merged PR [#17](https://github.com/ftooling/fcode/pull/17) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 20** - Pushed to [ftooling/.github](https://github.com/ftooling/.github)
+- **Dec 20** - Merged PR [#1](https://github.com/ftooling/.github/pull/1) in [ftooling/.github](https://github.com/ftooling/.github)
+- **Dec 20** - Merged PR [#1](https://github.com/ftooling/ftooling.github.io/pull/1) in [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
+- **Dec 20** - Merged PR [#1](https://github.com/ftooling/brand/pull/1) in [ftooling/brand](https://github.com/ftooling/brand)
 <!-- ACTIVITY_END -->
 
 ---
