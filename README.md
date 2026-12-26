@@ -159,16 +159,16 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Open-Source Contributions
 
 <!-- CONTRIBUTIONS_START -->
-- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 156.9k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
-- **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 103.4k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
-- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 75.8k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
+- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 157k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
+- **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 103.5k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
+- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 75.9k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
+- **[rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust)** ★ 61.9k: [Add ftooling/fcode](https://github.com/rust-unofficial/awesome-rust/pull/3303)
 - **[teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py)** ★ 20.7k: [Add notebook metadata export with sources list](https://github.com/teng-lin/notebooklm-py/pull/174)
 - **[keploy/keploy](https://github.com/keploy/keploy)** ★ 20.5k: [Use-after-close in isGoBinary function](https://github.com/keploy/keploy/pull/3927) · [Close response bodies in MockOutgoing and UpdateMockParams](https://github.com/keploy/keploy/pull/3932)
 - **[ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram)** ★ 6.4k: [Add Telegram Ads MCP](https://github.com/ebertti/awesome-telegram/pull/471)
 - **[Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer)** ★ 4k: [Add English README](https://github.com/Mouseww/anything-analyzer/pull/13)
-- **[TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)** ★ 1.5k: [Add Telegram Ads MCP to Marketing, Sales & CRM](https://github.com/TensorBlock/awesome-mcp-servers/pull/6565)
 
-**45 merged pull requests across 11 open-source projects.** Full list: [furkankoykiran.com.tr/en/contributions](https://furkankoykiran.com.tr/en/contributions/)
+**54 merged pull requests across 12 open-source projects.** Full list: [furkankoykiran.com.tr/en/contributions](https://furkankoykiran.com.tr/en/contributions/)
 <!-- CONTRIBUTIONS_END -->
 
 ---
@@ -176,26 +176,26 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Recent GitHub Activity
 
 <!-- ACTIVITY_START -->
-- **Dec 25** - Opened PR [#2](https://github.com/ftooling/vertical-template/pull/2) in [ftooling/vertical-template](https://github.com/ftooling/vertical-template)
-- **Dec 25** - Opened PR [#4](https://github.com/ftooling/freverse/pull/4) in [ftooling/freverse](https://github.com/ftooling/freverse)
-- **Dec 25** - Opened PR [#4](https://github.com/ftooling/fsecurity/pull/4) in [ftooling/fsecurity](https://github.com/ftooling/fsecurity)
-- **Dec 25** - Opened PR [#5](https://github.com/ftooling/fmath/pull/5) in [ftooling/fmath](https://github.com/ftooling/fmath)
-- **Dec 25** - Opened PR [#7](https://github.com/ftooling/ftooling.github.io/pull/7) in [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
-- **Dec 25** - Opened PR [#5](https://github.com/ftooling/brand/pull/5) in [ftooling/brand](https://github.com/ftooling/brand)
-- **Dec 25** - Opened PR [#4](https://github.com/ftooling/.github/pull/4) in [ftooling/.github](https://github.com/ftooling/.github)
-- **Dec 25** - Pushed to [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 25** - Opened PR [#68](https://github.com/ftooling/fcode/pull/68) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 25** - Pushed to [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
-- **Dec 25** - Merged PR [#59](https://github.com/ftooling/fcode/pull/59) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 25** - Opened issue [#1](https://github.com/ftooling/vertical-template/issues/1) in [ftooling/vertical-template](https://github.com/ftooling/vertical-template): fix(init): remove stale template leftovers and add [profile.release] + release.yml template
-- **Dec 25** - Opened issue [#3](https://github.com/ftooling/fsecurity/issues/3) in [ftooling/fsecurity](https://github.com/ftooling/fsecurity): feat(audit): detect insecure file permissions on .env/config files and clarify starter scope.toml
-- **Dec 25** - Opened issue [#2](https://github.com/ftooling/fsecurity/issues/2) in [ftooling/fsecurity](https://github.com/ftooling/fsecurity): chore(build): add [profile.release] stripping, workspace unsafe_code=forbid, and CI schema-lock diff
-- **Dec 25** - Opened issue [#4](https://github.com/ftooling/fmath/issues/4) in [ftooling/fmath](https://github.com/ftooling/fmath): ci(release): run fmt/clippy/test in release.yml and publish versioned cross-platform tarballs
-- **Dec 25** - Opened issue [#3](https://github.com/ftooling/fmath/issues/3) in [ftooling/fmath](https://github.com/ftooling/fmath): fix(mcp): investigate SymPy probe timeout flake and shutdown delay after math_doctor
-- **Dec 25** - Opened issue [#2](https://github.com/ftooling/fmath/issues/2) in [ftooling/fmath](https://github.com/ftooling/fmath): feat(plugin): align fmath with vertical-template v2 contract and MCP flags
-- **Dec 25** - Opened issue [#1](https://github.com/ftooling/fmath/issues/1) in [ftooling/fmath](https://github.com/ftooling/fmath): fix(interval): pow_u32 over-approximates even powers spanning zero (x^2 fails to prove >= 0)
-- **Dec 25** - Opened issue [#3](https://github.com/ftooling/freverse/issues/3) in [ftooling/freverse](https://github.com/ftooling/freverse): ci(release): add --locked builds and cross-platform macOS/Windows release targets
-- **Dec 25** - Opened issue [#2](https://github.com/ftooling/freverse/issues/2) in [ftooling/freverse](https://github.com/ftooling/freverse): fix(plugin): export-report command unconditionally fails without --path or --sha256
+- **Dec 26** - Merged PR [#81](https://github.com/ftooling/fcode/pull/81) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 26** - Closed issue [#1](https://github.com/ftooling/vertical-template/issues/1) in [ftooling/vertical-template](https://github.com/ftooling/vertical-template): fix(init): remove stale template leftovers and add [profile.release] + release.yml template
+- **Dec 26** - Merged PR [#3](https://github.com/ftooling/vertical-template/pull/3) in [ftooling/vertical-template](https://github.com/ftooling/vertical-template)
+- **Dec 26** - Closed issue [#3](https://github.com/ftooling/fsecurity/issues/3) in [ftooling/fsecurity](https://github.com/ftooling/fsecurity): feat(audit): detect insecure file permissions on .env/config files and clarify starter scope.toml
+- **Dec 26** - Closed issue [#2](https://github.com/ftooling/fsecurity/issues/2) in [ftooling/fsecurity](https://github.com/ftooling/fsecurity): chore(build): add [profile.release] stripping, workspace unsafe_code=forbid, and CI schema-lock diff
+- **Dec 26** - Merged PR [#5](https://github.com/ftooling/fsecurity/pull/5) in [ftooling/fsecurity](https://github.com/ftooling/fsecurity)
+- **Dec 26** - Closed issue [#3](https://github.com/ftooling/freverse/issues/3) in [ftooling/freverse](https://github.com/ftooling/freverse): ci(release): add --locked builds and cross-platform macOS/Windows release targets
+- **Dec 26** - Closed issue [#2](https://github.com/ftooling/freverse/issues/2) in [ftooling/freverse](https://github.com/ftooling/freverse): fix(plugin): export-report command unconditionally fails without --path or --sha256
+- **Dec 26** - Closed issue [#1](https://github.com/ftooling/freverse/issues/1) in [ftooling/freverse](https://github.com/ftooling/freverse): fix(ledger): enable SQLite WAL mode and synchronous=NORMAL to prevent ext4 stalls and MCP lock errors
+- **Dec 26** - Merged PR [#5](https://github.com/ftooling/freverse/pull/5) in [ftooling/freverse](https://github.com/ftooling/freverse)
+- **Dec 26** - Closed issue [#4](https://github.com/ftooling/fmath/issues/4) in [ftooling/fmath](https://github.com/ftooling/fmath): ci(release): run fmt/clippy/test in release.yml and publish versioned cross-platform tarballs
+- **Dec 26** - Closed issue [#3](https://github.com/ftooling/fmath/issues/3) in [ftooling/fmath](https://github.com/ftooling/fmath): fix(mcp): investigate SymPy probe timeout flake and shutdown delay after math_doctor
+- **Dec 26** - Closed issue [#2](https://github.com/ftooling/fmath/issues/2) in [ftooling/fmath](https://github.com/ftooling/fmath): feat(plugin): align fmath with vertical-template v2 contract and MCP flags
+- **Dec 26** - Closed issue [#1](https://github.com/ftooling/fmath/issues/1) in [ftooling/fmath](https://github.com/ftooling/fmath): fix(interval): pow_u32 over-approximates even powers spanning zero (x^2 fails to prove >= 0)
+- **Dec 26** - Merged PR [#6](https://github.com/ftooling/fmath/pull/6) in [ftooling/fmath](https://github.com/ftooling/fmath)
+- **Dec 26** - Merged PR [#11](https://github.com/ftooling/ftooling.github.io/pull/11) in [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
+- **Dec 26** - Merged PR [#5](https://github.com/ftooling/.github/pull/5) in [ftooling/.github](https://github.com/ftooling/.github)
+- **Dec 26** - Opened PR [#85](https://github.com/ftooling/fcode/pull/85) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 26** - Opened PR [#11](https://github.com/ftooling/ftooling.github.io/pull/11) in [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
+- **Dec 26** - Opened PR [#5](https://github.com/ftooling/.github/pull/5) in [ftooling/.github](https://github.com/ftooling/.github)
 <!-- ACTIVITY_END -->
 
 ---
