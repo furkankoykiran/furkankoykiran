@@ -118,9 +118,8 @@ me = Developer()
 ## Contact
 
 - Website: [furkankoykiran.com.tr](https://furkankoykiran.com.tr)
-- Blog: [English](https://blog.furkankoykiran.com.tr/en/) · [Türkçe](https://blog.furkankoykiran.com.tr/)
+- Blog: [blog.furkankoykiran.com.tr](https://blog.furkankoykiran.com.tr/en/)
 - Email: [furkankoykiran@gmail.com](mailto:furkankoykiran@gmail.com)
-- GitHub: [furkankoykiran](https://github.com/furkankoykiran)
 - LinkedIn: [furkankoykiran](https://www.linkedin.com/in/furkankoykiran/)
 - X: [@furkankoykiran](https://x.com/furkankoykiran)
 - Dev.to: [furkankoykiran](https://dev.to/furkankoykiran)
