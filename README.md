@@ -76,32 +76,32 @@ me = Developer()
 ### Recent activity
 
 <!-- ACTIVITY_START -->
-- **Dec 29** - Commented on PR [#110](https://github.com/ftooling/fcode/pull/110#issuecomment-8185092902) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Closed PR [#110](https://github.com/ftooling/fcode/pull/110) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Reviewed PR [#91](https://github.com/ftooling/fcode/pull/91#pullrequestreview-6543764208) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Reviewed PR [#91](https://github.com/ftooling/fcode/pull/91#pullrequestreview-6543764103) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Reviewed PR [#91](https://github.com/ftooling/fcode/pull/91#pullrequestreview-6543763972) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Reviewed PR [#91](https://github.com/ftooling/fcode/pull/91#pullrequestreview-6543763857) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Reviewed PR [#91](https://github.com/ftooling/fcode/pull/91#pullrequestreview-6543220757) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Reviewed PR [#91](https://github.com/ftooling/fcode/pull/91#pullrequestreview-6543220614) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Commented on PR [#109](https://github.com/ftooling/fcode/pull/109#issuecomment-8181850761) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Closed issue [#95](https://github.com/ftooling/fcode/issues/95) in [ftooling/fcode](https://github.com/ftooling/fcode): [bug]: Windows installer ships the export-bindings.exe developer tool
-- **Dec 29** - Reviewed PR [#109](https://github.com/ftooling/fcode/pull/109#pullrequestreview-6543184536) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Reviewed PR [#91](https://github.com/ftooling/fcode/pull/91#pullrequestreview-6542645396) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Pushed to [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Starred [zhinea/tinydroid](https://github.com/zhinea/tinydroid)
-- **Dec 29** - Merged PR [#86](https://github.com/ftooling/fcode/pull/86) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Reviewed PR [#86](https://github.com/ftooling/fcode/pull/86#pullrequestreview-6540094837) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Reviewed PR [#86](https://github.com/ftooling/fcode/pull/86#pullrequestreview-6540094291) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Reviewed PR [#86](https://github.com/ftooling/fcode/pull/86#pullrequestreview-6540094028) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Merged PR [#92](https://github.com/ftooling/fcode/pull/92) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Reviewed PR [#92](https://github.com/ftooling/fcode/pull/92#pullrequestreview-6539991889) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Assigned PR [#153](https://github.com/ftooling/fcode/pull/153) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Opened PR [#153](https://github.com/ftooling/fcode/pull/153) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Opened PR [#16](https://github.com/furkankoykiran/blog/pull/16) in [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
+- **Dec 30** - Opened PR [#14](https://github.com/furkankoykiran/furkankoykiran.github.io/pull/14) in [furkankoykiran/furkankoykiran.github.io](https://github.com/furkankoykiran/furkankoykiran.github.io)
+- **Dec 30** - Assigned PR [#25](https://github.com/ftooling/ftooling.github.io/pull/25) in [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
+- **Dec 30** - Opened PR [#25](https://github.com/ftooling/ftooling.github.io/pull/25) in [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
+- **Dec 30** - Assigned PR [#24](https://github.com/ftooling/ftooling.github.io/pull/24) in [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
+- **Dec 30** - Opened PR [#24](https://github.com/ftooling/ftooling.github.io/pull/24) in [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
+- **Dec 30** - Unlabeled issue [#138](https://github.com/ftooling/fcode/issues/138) in [ftooling/fcode](https://github.com/ftooling/fcode): feat(plugins): start plugins of a workspace after an approval
+- **Dec 30** - Unlabeled issue [#139](https://github.com/ftooling/fcode/issues/139) in [ftooling/fcode](https://github.com/ftooling/fcode): feat(tools): refuse a whole-file write when the file changed since it was read
+- **Dec 30** - Unlabeled issue [#140](https://github.com/ftooling/fcode/issues/140) in [ftooling/fcode](https://github.com/ftooling/fcode): fix(plugins): small points and rare cases after the user plugin change
+- **Dec 30** - Unlabeled issue [#143](https://github.com/ftooling/fcode/issues/143) in [ftooling/fcode](https://github.com/ftooling/fcode): Desktop: background notifications never fire while the window is hidden
+- **Dec 30** - Unlabeled issue [#145](https://github.com/ftooling/fcode/issues/145) in [ftooling/fcode](https://github.com/ftooling/fcode): Product pictures are blurry and stored twice
+- **Dec 30** - Unlabeled issue [#147](https://github.com/ftooling/fcode/issues/147) in [ftooling/fcode](https://github.com/ftooling/fcode): feat(engine): a task counts as done only when its checks pass
+- **Dec 30** - Unlabeled issue [#148](https://github.com/ftooling/fcode/issues/148) in [ftooling/fcode](https://github.com/ftooling/fcode): feat(engine): continue a long task after a restart or a provider limit
+- **Dec 30** - Commented on issue [#61](https://github.com/ftooling/fcode/issues/61#issuecomment-8203742530) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Commented on issue [#138](https://github.com/ftooling/fcode/issues/138#issuecomment-8203741988) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Labeled issue [#152](https://github.com/ftooling/fcode/issues/152) in [ftooling/fcode](https://github.com/ftooling/fcode): feat(cli): sign in to a provider from /connect
+- **Dec 30** - Opened issue [#152](https://github.com/ftooling/fcode/issues/152) in [ftooling/fcode](https://github.com/ftooling/fcode): feat(cli): sign in to a provider from /connect
+- **Dec 30** - Labeled issue [#151](https://github.com/ftooling/fcode/issues/151) in [ftooling/fcode](https://github.com/ftooling/fcode): feat(plugins): hooks for sessions, folders and compaction
 <!-- ACTIVITY_END -->
 
 ### Open-source contributions
 
 <!-- CONTRIBUTIONS_START -->
-- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 157.5k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
+- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 157.6k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
 - **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 103.8k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
 - **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 76.4k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
 - **[rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust)** ★ 62k: [Add ftooling/fcode](https://github.com/rust-unofficial/awesome-rust/pull/3303)
@@ -110,7 +110,7 @@ me = Developer()
 - **[ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram)** ★ 6.4k: [Add Telegram Ads MCP](https://github.com/ebertti/awesome-telegram/pull/471)
 - **[Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer)** ★ 4k: [Add English README](https://github.com/Mouseww/anything-analyzer/pull/13)
 
-**67 merged pull requests across 12 open-source projects.** Full list: [furkankoykiran.com.tr/en/contributions](https://furkankoykiran.com.tr/en/contributions/)
+**77 merged pull requests across 12 open-source projects.** Full list: [furkankoykiran.com.tr/en/contributions](https://furkankoykiran.com.tr/en/contributions/)
 <!-- CONTRIBUTIONS_END -->
 
 </details>
