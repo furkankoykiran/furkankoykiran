@@ -159,16 +159,16 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Open-Source Contributions
 
 <!-- CONTRIBUTIONS_START -->
-- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 157.4k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
-- **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 103.7k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
-- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 76.3k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
+- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 157.5k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
+- **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 103.8k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
+- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 76.4k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
 - **[rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust)** ★ 62k: [Add ftooling/fcode](https://github.com/rust-unofficial/awesome-rust/pull/3303)
 - **[teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py)** ★ 20.7k: [Add notebook metadata export with sources list](https://github.com/teng-lin/notebooklm-py/pull/174)
 - **[keploy/keploy](https://github.com/keploy/keploy)** ★ 20.5k: [Use-after-close in isGoBinary function](https://github.com/keploy/keploy/pull/3927) · [Close response bodies in MockOutgoing and UpdateMockParams](https://github.com/keploy/keploy/pull/3932)
 - **[ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram)** ★ 6.4k: [Add Telegram Ads MCP](https://github.com/ebertti/awesome-telegram/pull/471)
 - **[Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer)** ★ 4k: [Add English README](https://github.com/Mouseww/anything-analyzer/pull/13)
 
-**63 merged pull requests across 12 open-source projects.** Full list: [furkankoykiran.com.tr/en/contributions](https://furkankoykiran.com.tr/en/contributions/)
+**67 merged pull requests across 12 open-source projects.** Full list: [furkankoykiran.com.tr/en/contributions](https://furkankoykiran.com.tr/en/contributions/)
 <!-- CONTRIBUTIONS_END -->
 
 ---
@@ -176,26 +176,26 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Recent GitHub Activity
 
 <!-- ACTIVITY_START -->
-- **Dec 28** - Merged PR [#107](https://github.com/ftooling/fcode/pull/107) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 28** - Opened PR [#107](https://github.com/ftooling/fcode/pull/107) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 28** - Reviewed PR [#90](https://github.com/ftooling/fcode/pull/90#pullrequestreview-6529779365) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 28** - Reviewed PR [#90](https://github.com/ftooling/fcode/pull/90#pullrequestreview-6529779043) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 28** - Reviewed PR [#90](https://github.com/ftooling/fcode/pull/90#pullrequestreview-6529778621) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 28** - Reviewed PR [#90](https://github.com/ftooling/fcode/pull/90#pullrequestreview-6529778145) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 28** - Reviewed PR [#90](https://github.com/ftooling/fcode/pull/90#pullrequestreview-6529777613) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 28** - Reviewed PR [#90](https://github.com/ftooling/fcode/pull/90#pullrequestreview-6529777113) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 28** - Reviewed PR [#90](https://github.com/ftooling/fcode/pull/90#pullrequestreview-6529776621) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 28** - Reviewed PR [#90](https://github.com/ftooling/fcode/pull/90#pullrequestreview-6529776125) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 28** - Reviewed PR [#90](https://github.com/ftooling/fcode/pull/90#pullrequestreview-6529775621) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 28** - Reviewed PR [#90](https://github.com/ftooling/fcode/pull/90#pullrequestreview-6529775144) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 28** - Reviewed PR [#90](https://github.com/ftooling/fcode/pull/90#pullrequestreview-6529774722) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 28** - Reviewed PR [#90](https://github.com/ftooling/fcode/pull/90#pullrequestreview-6529774207) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 28** - Reviewed PR [#90](https://github.com/ftooling/fcode/pull/90#pullrequestreview-6529773646) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 28** - Reviewed PR [#90](https://github.com/ftooling/fcode/pull/90#pullrequestreview-6529773198) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 28** - Reviewed PR [#92](https://github.com/ftooling/fcode/pull/92#pullrequestreview-6529491923) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 28** - Reviewed PR [#92](https://github.com/ftooling/fcode/pull/92#pullrequestreview-6529491603) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 28** - Reviewed PR [#92](https://github.com/ftooling/fcode/pull/92#pullrequestreview-6529491392) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 28** - Reviewed PR [#92](https://github.com/ftooling/fcode/pull/92#pullrequestreview-6529491092) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 29** - Commented on PR [#110](https://github.com/ftooling/fcode/pull/110#issuecomment-8185092902) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 29** - Closed PR [#110](https://github.com/ftooling/fcode/pull/110) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 29** - Reviewed PR [#91](https://github.com/ftooling/fcode/pull/91#pullrequestreview-6543764208) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 29** - Reviewed PR [#91](https://github.com/ftooling/fcode/pull/91#pullrequestreview-6543764103) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 29** - Reviewed PR [#91](https://github.com/ftooling/fcode/pull/91#pullrequestreview-6543763972) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 29** - Reviewed PR [#91](https://github.com/ftooling/fcode/pull/91#pullrequestreview-6543763857) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 29** - Reviewed PR [#91](https://github.com/ftooling/fcode/pull/91#pullrequestreview-6543220757) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 29** - Reviewed PR [#91](https://github.com/ftooling/fcode/pull/91#pullrequestreview-6543220614) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 29** - Commented on PR [#109](https://github.com/ftooling/fcode/pull/109#issuecomment-8181850761) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 29** - Closed issue [#95](https://github.com/ftooling/fcode/issues/95) in [ftooling/fcode](https://github.com/ftooling/fcode): [bug]: Windows installer ships the export-bindings.exe developer tool
+- **Dec 29** - Reviewed PR [#109](https://github.com/ftooling/fcode/pull/109#pullrequestreview-6543184536) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 29** - Reviewed PR [#91](https://github.com/ftooling/fcode/pull/91#pullrequestreview-6542645396) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 29** - Pushed to [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 29** - Starred [zhinea/tinydroid](https://github.com/zhinea/tinydroid)
+- **Dec 29** - Merged PR [#86](https://github.com/ftooling/fcode/pull/86) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 29** - Reviewed PR [#86](https://github.com/ftooling/fcode/pull/86#pullrequestreview-6540094837) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 29** - Reviewed PR [#86](https://github.com/ftooling/fcode/pull/86#pullrequestreview-6540094291) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 29** - Reviewed PR [#86](https://github.com/ftooling/fcode/pull/86#pullrequestreview-6540094028) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 29** - Merged PR [#92](https://github.com/ftooling/fcode/pull/92) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 29** - Reviewed PR [#92](https://github.com/ftooling/fcode/pull/92#pullrequestreview-6539991889) in [ftooling/fcode](https://github.com/ftooling/fcode)
 <!-- ACTIVITY_END -->
 
 ---
