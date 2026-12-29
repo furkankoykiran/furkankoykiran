@@ -21,10 +21,10 @@ test('About excludes private, archived, forked and missing projects while retain
     repo('freqtrade-mcp', { private: true, visibility: 'private' }),
     repo('OmniWire-MCP', { archived: true }),
     repo('.claude', { fork: true }),
-    repo('fcode'), repo('fsecurity'),
+    repo('awesome-trending-repos'),
   ], about);
   assert.match(result, /"mcp_servers": \["DevTo-MCP"\]/);
-  assert.match(result, /"dev_tools": \["fcode", "fsecurity"\]/);
+  assert.match(result, /"dev_tools": \["awesome-trending-repos"\]/);
   assert.match(result, /Keep my personal statements/);
   for (const name of ['freqtrade-mcp', 'OmniWire-MCP', '.claude', 'upwork-mcp', 'no-longer-public']) {
     assert.ok(!result.includes(name), name);
@@ -48,6 +48,14 @@ test('Featured tolerates missing projects and uses live public metadata only', (
   assert.ok(result.includes('DevTo-MCP'));
   for (const name of ['freqtrade-mcp', 'OmniWire-MCP', '.claude', 'Quorum']) assert.ok(!result.includes(name), name);
   assert.equal(renderFeatured([]), 'No active public projects are currently featured.');
+});
+
+test('Featured lists at most five other projects', () => {
+  const result = renderFeatured([
+    'DevTo-MCP', 'freqtrade-mcp', 'OmniWire-MCP', '.claude', 'awesome-trending-repos',
+    'Quorum', 'ai-face-detector', 'EarthquakeSim',
+  ].map((name) => repo(name)));
+  assert.equal(result.split('\n').length, 5);
 });
 
 test('Old public events cannot reintroduce an owned repository that is now private', () => {
