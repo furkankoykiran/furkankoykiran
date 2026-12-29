@@ -52,7 +52,7 @@ const CONTRIB_PRS_PER_REPO = 2;
 const ABOUT_PROJECTS = {
   mcp_servers: ['DevTo-MCP', 'OmniWire-MCP', 'freqtrade-mcp', 'whop-mcp', 'upwork-mcp'],
   ai_agents: ['Quorum', 'claude-gemini-gateway', 'claude-codex-gateway'],
-  dev_tools: ['.claude', 'awesome-trending-repos'],
+  dev_tools: ['.claude', 'awesome-trending-repos', 'fcode', 'fsecurity'],
   trading: ['telegram-wallet-p2p-sdk', 'speedapi_lib'],
   ml: ['ai-face-detector'],
   productivity: ['Memoryze', 'codelyze'],
@@ -65,6 +65,10 @@ const FEATURED = [
   { repo: 'OmniWire-MCP', slug: 'omniwire-mcp', blurb: 'Fault-tolerant news MCP server that normalises RSS, Atom, JSON and HTML feeds behind circuit breakers.' },
   { repo: '.claude', slug: 'claude', label: 'claude-code-toolkit', blurb: 'One-command, reproducible Claude Code setup; every skill is pinned to a reviewed commit.' },
   { repo: 'awesome-trending-repos', slug: 'awesome-trending-repos', blurb: 'Daily curated list of trending GitHub repositories with a live dashboard, run entirely on GitHub Actions.' },
+  { repo: 'Quorum', slug: 'quorum', blurb: 'Multi-agent trading committee: agents debate and vote on every trade, with Shapley-based profit attribution.' },
+  { repo: 'telegram-wallet-p2p-sdk', slug: 'telegram-wallet-p2p-sdk', blurb: 'Python, Node.js and MCP clients for the Telegram Wallet P2P market: listings, best prices and spread analytics.' },
+  { repo: 'ai-face-detector', slug: 'ai-face-detector', blurb: 'MobileNetV2 transfer-learning model that tells AI-generated faces from real ones, served with FastAPI.' },
+  { repo: 'EarthquakeSim', slug: 'earthquakesim', blurb: 'Browser-based 3D earthquake emergency training simulator with aftershocks, scoring and CSV reports.' },
 ];
 
 /**
