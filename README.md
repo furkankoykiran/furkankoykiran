@@ -76,32 +76,32 @@ me = Developer()
 ### Recent activity
 
 <!-- ACTIVITY_START -->
-- **Dec 29** - Commented on PR [#110](https://github.com/ftooling/fcode/pull/110#issuecomment-8185092902) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Closed PR [#110](https://github.com/ftooling/fcode/pull/110) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Reviewed PR [#91](https://github.com/ftooling/fcode/pull/91#pullrequestreview-6543764208) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Reviewed PR [#91](https://github.com/ftooling/fcode/pull/91#pullrequestreview-6543764103) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Reviewed PR [#91](https://github.com/ftooling/fcode/pull/91#pullrequestreview-6543763972) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Reviewed PR [#91](https://github.com/ftooling/fcode/pull/91#pullrequestreview-6543763857) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Reviewed PR [#91](https://github.com/ftooling/fcode/pull/91#pullrequestreview-6543220757) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Reviewed PR [#91](https://github.com/ftooling/fcode/pull/91#pullrequestreview-6543220614) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Commented on PR [#109](https://github.com/ftooling/fcode/pull/109#issuecomment-8181850761) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Closed issue [#95](https://github.com/ftooling/fcode/issues/95) in [ftooling/fcode](https://github.com/ftooling/fcode): [bug]: Windows installer ships the export-bindings.exe developer tool
-- **Dec 29** - Reviewed PR [#109](https://github.com/ftooling/fcode/pull/109#pullrequestreview-6543184536) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Reviewed PR [#91](https://github.com/ftooling/fcode/pull/91#pullrequestreview-6542645396) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Pushed to [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Starred [zhinea/tinydroid](https://github.com/zhinea/tinydroid)
-- **Dec 29** - Merged PR [#86](https://github.com/ftooling/fcode/pull/86) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Reviewed PR [#86](https://github.com/ftooling/fcode/pull/86#pullrequestreview-6540094837) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Reviewed PR [#86](https://github.com/ftooling/fcode/pull/86#pullrequestreview-6540094291) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Reviewed PR [#86](https://github.com/ftooling/fcode/pull/86#pullrequestreview-6540094028) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Merged PR [#92](https://github.com/ftooling/fcode/pull/92) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 29** - Reviewed PR [#92](https://github.com/ftooling/fcode/pull/92#pullrequestreview-6539991889) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Closed issue [#145](https://github.com/ftooling/fcode/issues/145) in [ftooling/fcode](https://github.com/ftooling/fcode): Product pictures are blurry and stored twice
+- **Dec 30** - Merged PR [#155](https://github.com/ftooling/fcode/pull/155) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Reviewed PR [#155](https://github.com/ftooling/fcode/pull/155#pullrequestreview-6555022909) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Closed issue [#143](https://github.com/ftooling/fcode/issues/143) in [ftooling/fcode](https://github.com/ftooling/fcode): Desktop: background notifications never fire while the window is hidden
+- **Dec 30** - Merged PR [#144](https://github.com/ftooling/fcode/pull/144) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Opened PR [#19](https://github.com/furkankoykiran/blog/pull/19) in [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
+- **Dec 30** - Reviewed PR [#154](https://github.com/ftooling/fcode/pull/154#pullrequestreview-6554917472) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Reviewed PR [#154](https://github.com/ftooling/fcode/pull/154#pullrequestreview-6554916798) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Reviewed PR [#154](https://github.com/ftooling/fcode/pull/154#pullrequestreview-6554916460) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Reviewed PR [#154](https://github.com/ftooling/fcode/pull/154#pullrequestreview-6554916084) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Reviewed PR [#144](https://github.com/ftooling/fcode/pull/144#pullrequestreview-6554795669) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Reviewed PR [#144](https://github.com/ftooling/fcode/pull/144#pullrequestreview-6554795314) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Reviewed PR [#144](https://github.com/ftooling/fcode/pull/144#pullrequestreview-6554794992) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Reviewed PR [#144](https://github.com/ftooling/fcode/pull/144#pullrequestreview-6554794353) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Assigned issue [#160](https://github.com/ftooling/fcode/issues/160) in [ftooling/fcode](https://github.com/ftooling/fcode): [bug]: a session picked during a late workspace restoration can be replaced by an empty draft
+- **Dec 30** - Labeled issue [#160](https://github.com/ftooling/fcode/issues/160) in [ftooling/fcode](https://github.com/ftooling/fcode): [bug]: a session picked during a late workspace restoration can be replaced by an empty draft
+- **Dec 30** - Opened issue [#160](https://github.com/ftooling/fcode/issues/160) in [ftooling/fcode](https://github.com/ftooling/fcode): [bug]: a session picked during a late workspace restoration can be replaced by an empty draft
+- **Dec 30** - Commented on issue [#66](https://github.com/ftooling/fcode/issues/66#issuecomment-8208399632) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Commented on PR [#155](https://github.com/ftooling/fcode/pull/155#issuecomment-8208371510) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Merged PR [#153](https://github.com/ftooling/fcode/pull/153) in [ftooling/fcode](https://github.com/ftooling/fcode)
 <!-- ACTIVITY_END -->
 
 ### Open-source contributions
 
 <!-- CONTRIBUTIONS_START -->
-- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 157.5k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
+- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 157.6k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
 - **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 103.8k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
 - **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 76.4k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
 - **[rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust)** ★ 62k: [Add ftooling/fcode](https://github.com/rust-unofficial/awesome-rust/pull/3303)
@@ -110,7 +110,7 @@ me = Developer()
 - **[ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram)** ★ 6.4k: [Add Telegram Ads MCP](https://github.com/ebertti/awesome-telegram/pull/471)
 - **[Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer)** ★ 4k: [Add English README](https://github.com/Mouseww/anything-analyzer/pull/13)
 
-**67 merged pull requests across 12 open-source projects.** Full list: [furkankoykiran.com.tr/en/contributions](https://furkankoykiran.com.tr/en/contributions/)
+**85 merged pull requests across 12 open-source projects.** Full list: [furkankoykiran.com.tr/en/contributions](https://furkankoykiran.com.tr/en/contributions/)
 <!-- CONTRIBUTIONS_END -->
 
 </details>
