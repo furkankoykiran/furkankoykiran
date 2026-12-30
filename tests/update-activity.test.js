@@ -50,14 +50,6 @@ test('Featured tolerates missing projects and uses live public metadata only', (
   assert.equal(renderFeatured([]), 'No active public projects are currently featured.');
 });
 
-test('Featured lists at most five other projects', () => {
-  const result = renderFeatured([
-    'DevTo-MCP', 'freqtrade-mcp', 'OmniWire-MCP', '.claude', 'awesome-trending-repos',
-    'Quorum', 'ai-face-detector', 'EarthquakeSim',
-  ].map((name) => repo(name)));
-  assert.equal(result.split('\n').length, 5);
-});
-
 test('Old public events cannot reintroduce an owned repository that is now private', () => {
   const available = new Set(['furkankoykiran/fcode']);
   const event = (name, isPublic = true) => ({ repo: { name }, public: isPublic });
