@@ -188,7 +188,7 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 - **[ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram)** ★ 6.4k: [Add Telegram Ads MCP](https://github.com/ebertti/awesome-telegram/pull/471)
 - **[Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer)** ★ 4k: [Add English README](https://github.com/Mouseww/anything-analyzer/pull/13)
 
-**86 merged pull requests across 12 open-source projects.** Full list: [furkankoykiran.com.tr/en/contributions](https://furkankoykiran.com.tr/en/contributions/)
+**87 merged pull requests across 12 open-source projects.** Full list: [furkankoykiran.com.tr/en/contributions](https://furkankoykiran.com.tr/en/contributions/)
 <!-- CONTRIBUTIONS_END -->
 
 ---
@@ -196,26 +196,26 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Recent GitHub Activity
 
 <!-- ACTIVITY_START -->
+- **Dec 30** - Opened PR [#20](https://github.com/furkankoykiran/blog/pull/20) in [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
+- **Dec 30** - Merged PR [#19](https://github.com/furkankoykiran/blog/pull/19) in [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
+- **Dec 30** - Merged PR [#161](https://github.com/ftooling/fcode/pull/161) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Assigned issue [#163](https://github.com/ftooling/fcode/issues/163) in [ftooling/fcode](https://github.com/ftooling/fcode): docs: show real pictures where a picture explains more than text
+- **Dec 30** - Labeled issue [#163](https://github.com/ftooling/fcode/issues/163) in [ftooling/fcode](https://github.com/ftooling/fcode): docs: show real pictures where a picture explains more than text
+- **Dec 30** - Opened issue [#163](https://github.com/ftooling/fcode/issues/163) in [ftooling/fcode](https://github.com/ftooling/fcode): docs: show real pictures where a picture explains more than text
+- **Dec 30** - Assigned issue [#162](https://github.com/ftooling/fcode/issues/162) in [ftooling/fcode](https://github.com/ftooling/fcode): docs site: the menu button sits at the top edge and its cross is broken
+- **Dec 30** - Labeled issue [#162](https://github.com/ftooling/fcode/issues/162) in [ftooling/fcode](https://github.com/ftooling/fcode): docs site: the menu button sits at the top edge and its cross is broken
+- **Dec 30** - Opened issue [#162](https://github.com/ftooling/fcode/issues/162) in [ftooling/fcode](https://github.com/ftooling/fcode): docs site: the menu button sits at the top edge and its cross is broken
+- **Dec 30** - Reviewed PR [#22](https://github.com/ftooling/ftooling.github.io/pull/22#pullrequestreview-6555486483) in [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
+- **Dec 30** - Reviewed PR [#22](https://github.com/ftooling/ftooling.github.io/pull/22#pullrequestreview-6555486261) in [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
+- **Dec 30** - Reviewed PR [#22](https://github.com/ftooling/ftooling.github.io/pull/22#pullrequestreview-6555486059) in [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
+- **Dec 30** - Reviewed PR [#22](https://github.com/ftooling/ftooling.github.io/pull/22#pullrequestreview-6555485788) in [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
+- **Dec 30** - Reviewed PR [#159](https://github.com/ftooling/fcode/pull/159#pullrequestreview-6555474320) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Reviewed PR [#159](https://github.com/ftooling/fcode/pull/159#pullrequestreview-6555473747) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Reviewed PR [#159](https://github.com/ftooling/fcode/pull/159#pullrequestreview-6555472762) in [ftooling/fcode](https://github.com/ftooling/fcode)
 - **Dec 30** - Assigned PR [#161](https://github.com/ftooling/fcode/pull/161) in [ftooling/fcode](https://github.com/ftooling/fcode)
 - **Dec 30** - Opened PR [#161](https://github.com/ftooling/fcode/pull/161) in [ftooling/fcode](https://github.com/ftooling/fcode)
 - **Dec 30** - Reviewed PR [#159](https://github.com/ftooling/fcode/pull/159#pullrequestreview-6555315403) in [ftooling/fcode](https://github.com/ftooling/fcode)
 - **Dec 30** - Reviewed PR [#159](https://github.com/ftooling/fcode/pull/159#pullrequestreview-6555245139) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Reviewed PR [#159](https://github.com/ftooling/fcode/pull/159#pullrequestreview-6555244903) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Merged PR [#154](https://github.com/ftooling/fcode/pull/154) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Closed issue [#145](https://github.com/ftooling/fcode/issues/145) in [ftooling/fcode](https://github.com/ftooling/fcode): Product pictures are blurry and stored twice
-- **Dec 30** - Merged PR [#155](https://github.com/ftooling/fcode/pull/155) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Reviewed PR [#155](https://github.com/ftooling/fcode/pull/155#pullrequestreview-6555022909) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Closed issue [#143](https://github.com/ftooling/fcode/issues/143) in [ftooling/fcode](https://github.com/ftooling/fcode): Desktop: background notifications never fire while the window is hidden
-- **Dec 30** - Merged PR [#144](https://github.com/ftooling/fcode/pull/144) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Opened PR [#19](https://github.com/furkankoykiran/blog/pull/19) in [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
-- **Dec 30** - Reviewed PR [#154](https://github.com/ftooling/fcode/pull/154#pullrequestreview-6554917472) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Reviewed PR [#154](https://github.com/ftooling/fcode/pull/154#pullrequestreview-6554916798) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Reviewed PR [#154](https://github.com/ftooling/fcode/pull/154#pullrequestreview-6554916460) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Reviewed PR [#154](https://github.com/ftooling/fcode/pull/154#pullrequestreview-6554916084) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Reviewed PR [#144](https://github.com/ftooling/fcode/pull/144#pullrequestreview-6554795669) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Reviewed PR [#144](https://github.com/ftooling/fcode/pull/144#pullrequestreview-6554795314) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Reviewed PR [#144](https://github.com/ftooling/fcode/pull/144#pullrequestreview-6554794992) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Reviewed PR [#144](https://github.com/ftooling/fcode/pull/144#pullrequestreview-6554794353) in [ftooling/fcode](https://github.com/ftooling/fcode)
 <!-- ACTIVITY_END -->
 
 ---
