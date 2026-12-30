@@ -180,15 +180,15 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 
 <!-- CONTRIBUTIONS_START -->
 - **[github/spec-kit](https://github.com/github/spec-kit)** ★ 157.6k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
-- **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 103.8k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
-- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 76.4k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
+- **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 103.9k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
+- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 76.5k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
 - **[rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust)** ★ 62k: [Add ftooling/fcode](https://github.com/rust-unofficial/awesome-rust/pull/3303)
 - **[teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py)** ★ 20.7k: [Add notebook metadata export with sources list](https://github.com/teng-lin/notebooklm-py/pull/174)
 - **[keploy/keploy](https://github.com/keploy/keploy)** ★ 20.5k: [Use-after-close in isGoBinary function](https://github.com/keploy/keploy/pull/3927) · [Close response bodies in MockOutgoing and UpdateMockParams](https://github.com/keploy/keploy/pull/3932)
 - **[ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram)** ★ 6.4k: [Add Telegram Ads MCP](https://github.com/ebertti/awesome-telegram/pull/471)
 - **[Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer)** ★ 4k: [Add English README](https://github.com/Mouseww/anything-analyzer/pull/13)
 
-**87 merged pull requests across 12 open-source projects.** Full list: [furkankoykiran.com.tr/en/contributions](https://furkankoykiran.com.tr/en/contributions/)
+**91 merged pull requests across 13 open-source projects.** Full list: [furkankoykiran.com.tr/en/contributions](https://furkankoykiran.com.tr/en/contributions/)
 <!-- CONTRIBUTIONS_END -->
 
 ---
@@ -196,26 +196,26 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Recent GitHub Activity
 
 <!-- ACTIVITY_START -->
-- **Dec 30** - Opened PR [#20](https://github.com/furkankoykiran/blog/pull/20) in [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
-- **Dec 30** - Merged PR [#19](https://github.com/furkankoykiran/blog/pull/19) in [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
-- **Dec 30** - Merged PR [#161](https://github.com/ftooling/fcode/pull/161) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Assigned issue [#163](https://github.com/ftooling/fcode/issues/163) in [ftooling/fcode](https://github.com/ftooling/fcode): docs: show real pictures where a picture explains more than text
-- **Dec 30** - Labeled issue [#163](https://github.com/ftooling/fcode/issues/163) in [ftooling/fcode](https://github.com/ftooling/fcode): docs: show real pictures where a picture explains more than text
-- **Dec 30** - Opened issue [#163](https://github.com/ftooling/fcode/issues/163) in [ftooling/fcode](https://github.com/ftooling/fcode): docs: show real pictures where a picture explains more than text
-- **Dec 30** - Assigned issue [#162](https://github.com/ftooling/fcode/issues/162) in [ftooling/fcode](https://github.com/ftooling/fcode): docs site: the menu button sits at the top edge and its cross is broken
-- **Dec 30** - Labeled issue [#162](https://github.com/ftooling/fcode/issues/162) in [ftooling/fcode](https://github.com/ftooling/fcode): docs site: the menu button sits at the top edge and its cross is broken
-- **Dec 30** - Opened issue [#162](https://github.com/ftooling/fcode/issues/162) in [ftooling/fcode](https://github.com/ftooling/fcode): docs site: the menu button sits at the top edge and its cross is broken
-- **Dec 30** - Reviewed PR [#22](https://github.com/ftooling/ftooling.github.io/pull/22#pullrequestreview-6555486483) in [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
-- **Dec 30** - Reviewed PR [#22](https://github.com/ftooling/ftooling.github.io/pull/22#pullrequestreview-6555486261) in [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
-- **Dec 30** - Reviewed PR [#22](https://github.com/ftooling/ftooling.github.io/pull/22#pullrequestreview-6555486059) in [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
-- **Dec 30** - Reviewed PR [#22](https://github.com/ftooling/ftooling.github.io/pull/22#pullrequestreview-6555485788) in [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
-- **Dec 30** - Reviewed PR [#159](https://github.com/ftooling/fcode/pull/159#pullrequestreview-6555474320) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Reviewed PR [#159](https://github.com/ftooling/fcode/pull/159#pullrequestreview-6555473747) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Reviewed PR [#159](https://github.com/ftooling/fcode/pull/159#pullrequestreview-6555472762) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Assigned PR [#161](https://github.com/ftooling/fcode/pull/161) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Opened PR [#161](https://github.com/ftooling/fcode/pull/161) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Reviewed PR [#159](https://github.com/ftooling/fcode/pull/159#pullrequestreview-6555315403) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Reviewed PR [#159](https://github.com/ftooling/fcode/pull/159#pullrequestreview-6555245139) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Reviewed PR [#168](https://github.com/ftooling/fcode/pull/168#pullrequestreview-6556855426) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Reviewed PR [#168](https://github.com/ftooling/fcode/pull/168#pullrequestreview-6556847367) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Reviewed PR [#168](https://github.com/ftooling/fcode/pull/168#pullrequestreview-6556846968) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Reviewed PR [#165](https://github.com/ftooling/fcode/pull/165#pullrequestreview-6556846538) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Reviewed PR [#165](https://github.com/ftooling/fcode/pull/165#pullrequestreview-6556846153) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Closed issue [#166](https://github.com/ftooling/fcode/issues/166) in [ftooling/fcode](https://github.com/ftooling/fcode): [bug]: in Connect a provider the Amazon Bedrock row lies over the Anthropic row
+- **Dec 30** - Merged PR [#167](https://github.com/ftooling/fcode/pull/167) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Reviewed PR [#167](https://github.com/ftooling/fcode/pull/167#pullrequestreview-6556552138) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Pushed to [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Labeled issue [#169](https://github.com/ftooling/fcode/issues/169) in [ftooling/fcode](https://github.com/ftooling/fcode): Desktop: a calmer list in Connect a provider
+- **Dec 30** - Opened issue [#169](https://github.com/ftooling/fcode/issues/169) in [ftooling/fcode](https://github.com/ftooling/fcode): Desktop: a calmer list in Connect a provider
+- **Dec 30** - Reviewed PR [#168](https://github.com/ftooling/fcode/pull/168#pullrequestreview-6556337465) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Assigned PR [#168](https://github.com/ftooling/fcode/pull/168) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Opened PR [#168](https://github.com/ftooling/fcode/pull/168) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Assigned PR [#167](https://github.com/ftooling/fcode/pull/167) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Opened PR [#167](https://github.com/ftooling/fcode/pull/167) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 30** - Assigned issue [#166](https://github.com/ftooling/fcode/issues/166) in [ftooling/fcode](https://github.com/ftooling/fcode): [bug]: in Connect a provider the Amazon Bedrock row lies over the Anthropic row
+- **Dec 30** - Labeled issue [#166](https://github.com/ftooling/fcode/issues/166) in [ftooling/fcode](https://github.com/ftooling/fcode): [bug]: in Connect a provider the Amazon Bedrock row lies over the Anthropic row
+- **Dec 30** - Opened issue [#166](https://github.com/ftooling/fcode/issues/166) in [ftooling/fcode](https://github.com/ftooling/fcode): [bug]: in Connect a provider the Amazon Bedrock row lies over the Anthropic row
+- **Dec 30** - Reviewed PR [#22](https://github.com/ftooling/ftooling.github.io/pull/22#pullrequestreview-6556071812) in [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
 <!-- ACTIVITY_END -->
 
 ---
