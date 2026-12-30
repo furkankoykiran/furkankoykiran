@@ -10,8 +10,8 @@ I build [fcode](https://github.com/ftooling/fcode), an open source, local-first 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ftooling/fcode/main/website/public/demo/desktop-light.webp" type="image/webp" />
-    <img src="https://raw.githubusercontent.com/ftooling/fcode/main/website/public/demo/card/desktop-sessions.webp" width="840" height="525" alt="fcode desktop app showing a session workspace, transcript, sidebar, and checks matrix." />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ftooling/fcode/main/website/public/demo/fcode-desktop-session-light.webp" type="image/webp" />
+    <img src="https://raw.githubusercontent.com/ftooling/fcode/main/website/public/demo/fcode-desktop-session-dark.webp" width="840" height="525" alt="fcode desktop app: a request to add a Retry-After header, the edited file, and all tests passing." />
   </picture>
 </p>
 
