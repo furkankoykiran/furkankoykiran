@@ -179,16 +179,16 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Open-Source Contributions
 
 <!-- CONTRIBUTIONS_START -->
-- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 157.6k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
-- **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 103.9k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
-- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 76.5k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
-- **[rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust)** ★ 62k: [Add ftooling/fcode](https://github.com/rust-unofficial/awesome-rust/pull/3303)
+- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 157.7k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
+- **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 104k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
+- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 76.6k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
+- **[rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust)** ★ 62.1k: [Add ftooling/fcode](https://github.com/rust-unofficial/awesome-rust/pull/3303)
 - **[teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py)** ★ 20.7k: [Add notebook metadata export with sources list](https://github.com/teng-lin/notebooklm-py/pull/174)
 - **[keploy/keploy](https://github.com/keploy/keploy)** ★ 20.5k: [Use-after-close in isGoBinary function](https://github.com/keploy/keploy/pull/3927) · [Close response bodies in MockOutgoing and UpdateMockParams](https://github.com/keploy/keploy/pull/3932)
 - **[ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram)** ★ 6.4k: [Add Telegram Ads MCP](https://github.com/ebertti/awesome-telegram/pull/471)
-- **[Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer)** ★ 4k: [Add English README](https://github.com/Mouseww/anything-analyzer/pull/13)
+- **[Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer)** ★ 4.1k: [Add English README](https://github.com/Mouseww/anything-analyzer/pull/13)
 
-**91 merged pull requests across 13 open-source projects.** Full list: [furkankoykiran.com.tr/en/contributions](https://furkankoykiran.com.tr/en/contributions/)
+**107 merged pull requests across 13 open-source projects.** Full list: [furkankoykiran.com.tr/en/contributions](https://furkankoykiran.com.tr/en/contributions/)
 <!-- CONTRIBUTIONS_END -->
 
 ---
@@ -196,26 +196,26 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Recent GitHub Activity
 
 <!-- ACTIVITY_START -->
-- **Dec 30** - Reviewed PR [#168](https://github.com/ftooling/fcode/pull/168#pullrequestreview-6556855426) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Reviewed PR [#168](https://github.com/ftooling/fcode/pull/168#pullrequestreview-6556847367) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Reviewed PR [#168](https://github.com/ftooling/fcode/pull/168#pullrequestreview-6556846968) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Reviewed PR [#165](https://github.com/ftooling/fcode/pull/165#pullrequestreview-6556846538) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Reviewed PR [#165](https://github.com/ftooling/fcode/pull/165#pullrequestreview-6556846153) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Closed issue [#166](https://github.com/ftooling/fcode/issues/166) in [ftooling/fcode](https://github.com/ftooling/fcode): [bug]: in Connect a provider the Amazon Bedrock row lies over the Anthropic row
-- **Dec 30** - Merged PR [#167](https://github.com/ftooling/fcode/pull/167) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Reviewed PR [#167](https://github.com/ftooling/fcode/pull/167#pullrequestreview-6556552138) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Pushed to [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Labeled issue [#169](https://github.com/ftooling/fcode/issues/169) in [ftooling/fcode](https://github.com/ftooling/fcode): Desktop: a calmer list in Connect a provider
-- **Dec 30** - Opened issue [#169](https://github.com/ftooling/fcode/issues/169) in [ftooling/fcode](https://github.com/ftooling/fcode): Desktop: a calmer list in Connect a provider
-- **Dec 30** - Reviewed PR [#168](https://github.com/ftooling/fcode/pull/168#pullrequestreview-6556337465) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Assigned PR [#168](https://github.com/ftooling/fcode/pull/168) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Opened PR [#168](https://github.com/ftooling/fcode/pull/168) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Assigned PR [#167](https://github.com/ftooling/fcode/pull/167) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Opened PR [#167](https://github.com/ftooling/fcode/pull/167) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 30** - Assigned issue [#166](https://github.com/ftooling/fcode/issues/166) in [ftooling/fcode](https://github.com/ftooling/fcode): [bug]: in Connect a provider the Amazon Bedrock row lies over the Anthropic row
-- **Dec 30** - Labeled issue [#166](https://github.com/ftooling/fcode/issues/166) in [ftooling/fcode](https://github.com/ftooling/fcode): [bug]: in Connect a provider the Amazon Bedrock row lies over the Anthropic row
-- **Dec 30** - Opened issue [#166](https://github.com/ftooling/fcode/issues/166) in [ftooling/fcode](https://github.com/ftooling/fcode): [bug]: in Connect a provider the Amazon Bedrock row lies over the Anthropic row
-- **Dec 30** - Reviewed PR [#22](https://github.com/ftooling/ftooling.github.io/pull/22#pullrequestreview-6556071812) in [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
+- **Dec 31** - Merged PR [#201](https://github.com/ftooling/fcode/pull/201) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 31** - Commented on issue [#199](https://github.com/ftooling/fcode/issues/199#issuecomment-8254785171) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 31** - Assigned issue [#199](https://github.com/ftooling/fcode/issues/199) in [ftooling/fcode](https://github.com/ftooling/fcode): fix(cli): percent-encode id segments and reject dot segments in daemon request paths
+- **Dec 31** - Opened PR [#207](https://github.com/ftooling/fcode/pull/207) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 31** - Opened PR [#27](https://github.com/furkankoykiran/blog/pull/27) in [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
+- **Dec 31** - Opened PR [#206](https://github.com/ftooling/fcode/pull/206) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 31** - Opened PR [#205](https://github.com/ftooling/fcode/pull/205) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Dec 31** - Merged PR [#30](https://github.com/ftooling/ftooling.github.io/pull/30) in [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
+- **Dec 31** - Opened PR [#30](https://github.com/ftooling/ftooling.github.io/pull/30) in [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
+- **Dec 31** - Assigned issue [#172](https://github.com/ftooling/fcode/issues/172) in [ftooling/fcode](https://github.com/ftooling/fcode): feat(plugins): expand host-owned UI extension points for vertical packs
+- **Dec 31** - Assigned issue [#149](https://github.com/ftooling/fcode/issues/149) in [ftooling/fcode](https://github.com/ftooling/fcode): feat(provider): show retries and wait longer between them
+- **Dec 31** - Assigned issue [#150](https://github.com/ftooling/fcode/issues/150) in [ftooling/fcode](https://github.com/ftooling/fcode): feat(tools): a default time limit for every tool call
+- **Dec 31** - Assigned issue [#203](https://github.com/ftooling/fcode/issues/203) in [ftooling/fcode](https://github.com/ftooling/fcode): ci(release): add Preview/RC channel pipeline (vX.Y.Z-rc.N -> dogfooding -> stable)
+- **Dec 31** - Opened issue [#12](https://github.com/ftooling/fsecurity/issues/12) in [ftooling/fsecurity](https://github.com/ftooling/fsecurity): feat(report): add responsible disclosure advisory bundle and SARIF/H1 parity
+- **Dec 31** - Opened issue [#11](https://github.com/ftooling/fsecurity/issues/11) in [ftooling/fsecurity](https://github.com/ftooling/fsecurity): feat(poc): isolated command/HTTP PoC verification harness with proof hashes
+- **Dec 31** - Opened issue [#10](https://github.com/ftooling/fsecurity/issues/10) in [ftooling/fsecurity](https://github.com/ftooling/fsecurity): Live SARIF & Finding Triage UI: CWE/CVSS/severity filters
+- **Dec 31** - Opened issue [#9](https://github.com/ftooling/fsecurity/issues/9) in [ftooling/fsecurity](https://github.com/ftooling/fsecurity): Sandboxed Tool Bridges: Semgrep/Nuclei/Trivy/Gitleaks scope guard
+- **Dec 31** - Labeled issue [#18](https://github.com/ftooling/freverse/issues/18) in [ftooling/freverse](https://github.com/ftooling/freverse): feat(desktop): RE workspace panels via fcode plugin UI extension bridge
+- **Dec 31** - Opened issue [#18](https://github.com/ftooling/freverse/issues/18) in [ftooling/freverse](https://github.com/ftooling/freverse): feat(desktop): RE workspace panels via fcode plugin UI extension bridge
+- **Dec 31** - Labeled issue [#17](https://github.com/ftooling/freverse/issues/17) in [ftooling/freverse](https://github.com/ftooling/freverse): feat(ios): IPA/Info.plist/entitlements/Mach-O/class-dump static analysis
 <!-- ACTIVITY_END -->
 
 ---
@@ -223,11 +223,11 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Latest Blog Posts
 
 <!-- BLOG_START -->
-- [Why IExplorerCommand Menus Miss Windows File Dialogs](https://blog.furkankoykiran.com.tr/en/posts/windows-file-dialogs-context-menu/) (Dec 13, 2026)
-- [GitHub Actions Self-Hosted Runner on Linux: Setup Guide](https://blog.furkankoykiran.com.tr/en/posts/github-actions-self-hosted-runner/) (May 6, 2026)
-- [freqtrade-mcp: An MCP Server for Your Freqtrade Bot](https://blog.furkankoykiran.com.tr/en/posts/freqtrade-mcp-server/) (Apr 4, 2026)
-- [awesome-trending-repos: Tracking GitHub Trending Daily](https://blog.furkankoykiran.com.tr/en/posts/awesome-trending-repos-web/) (Mar 27, 2026)
-- [CLI-Anything Browser Harness: My First MCP Backend PR](https://blog.furkankoykiran.com.tr/en/posts/cli-anything-browser-automation-contribution/) (Mar 22, 2026)
+- [Your First fcode Hour, From Install to Undo](https://blog.furkankoykiran.com.tr/en/posts/fcode-first-hour/) (Dec 30, 2026)
+- [Adding Tools to fcode with One Folder and One File](https://blog.furkankoykiran.com.tr/en/posts/fcode-plugins/) (Dec 30, 2026)
+- [fsecurity: It Never Visits an Address Outside Your List](https://blog.furkankoykiran.com.tr/en/posts/fsecurity-scope/) (Dec 30, 2026)
+- [A Short Path Can Wipe Your Chrome Cookies](https://blog.furkankoykiran.com.tr/en/posts/chromium-short-path/) (Dec 30, 2026)
+- [What If Your Coding Agent Picks the Wrong Command?](https://blog.furkankoykiran.com.tr/en/posts/fcode-sandbox/) (Dec 30, 2026)
 <!-- BLOG_END -->
 
 <div align="center">
