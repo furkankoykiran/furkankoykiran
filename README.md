@@ -179,8 +179,8 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Open-Source Contributions
 
 <!-- CONTRIBUTIONS_START -->
-- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 157.7k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
-- **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 104k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
+- **[github/spec-kit](https://github.com/github/spec-kit)** ★ 157.9k: [Add Goose AI agent support](https://github.com/github/spec-kit/pull/2015)
+- **[microsoft/playwright](https://github.com/microsoft/playwright)** ★ 104.1k: [Sanitize malformed Unicode in MCP responses](https://github.com/microsoft/playwright/pull/39625) · [Split header value only on first colon in headerParser](https://github.com/microsoft/playwright/pull/39401)
 - **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** ★ 76.6k: [Add security hardening for DOMShell MCP automation](https://github.com/HKUDS/CLI-Anything/pull/156) · [Add Browser automation CLI via DOMShell MCP server](https://github.com/HKUDS/CLI-Anything/pull/118)
 - **[rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust)** ★ 62.1k: [Add ftooling/fcode](https://github.com/rust-unofficial/awesome-rust/pull/3303)
 - **[teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py)** ★ 20.7k: [Add notebook metadata export with sources list](https://github.com/teng-lin/notebooklm-py/pull/174)
@@ -188,7 +188,7 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 - **[ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram)** ★ 6.4k: [Add Telegram Ads MCP](https://github.com/ebertti/awesome-telegram/pull/471)
 - **[Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer)** ★ 4.1k: [Add English README](https://github.com/Mouseww/anything-analyzer/pull/13)
 
-**107 merged pull requests across 13 open-source projects.** Full list: [furkankoykiran.com.tr/en/contributions](https://furkankoykiran.com.tr/en/contributions/)
+**121 merged pull requests across 13 open-source projects.** Full list: [furkankoykiran.com.tr/en/contributions](https://furkankoykiran.com.tr/en/contributions/)
 <!-- CONTRIBUTIONS_END -->
 
 ---
@@ -196,26 +196,26 @@ Computer vision with transfer learning, such as a MobileNetV2 model that separat
 ## Recent GitHub Activity
 
 <!-- ACTIVITY_START -->
-- **Dec 31** - Merged PR [#201](https://github.com/ftooling/fcode/pull/201) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 31** - Commented on issue [#199](https://github.com/ftooling/fcode/issues/199#issuecomment-8254785171) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 31** - Assigned issue [#199](https://github.com/ftooling/fcode/issues/199) in [ftooling/fcode](https://github.com/ftooling/fcode): fix(cli): percent-encode id segments and reject dot segments in daemon request paths
-- **Dec 31** - Opened PR [#207](https://github.com/ftooling/fcode/pull/207) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 31** - Opened PR [#27](https://github.com/furkankoykiran/blog/pull/27) in [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
-- **Dec 31** - Opened PR [#206](https://github.com/ftooling/fcode/pull/206) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 31** - Opened PR [#205](https://github.com/ftooling/fcode/pull/205) in [ftooling/fcode](https://github.com/ftooling/fcode)
-- **Dec 31** - Merged PR [#30](https://github.com/ftooling/ftooling.github.io/pull/30) in [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
-- **Dec 31** - Opened PR [#30](https://github.com/ftooling/ftooling.github.io/pull/30) in [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
-- **Dec 31** - Assigned issue [#172](https://github.com/ftooling/fcode/issues/172) in [ftooling/fcode](https://github.com/ftooling/fcode): feat(plugins): expand host-owned UI extension points for vertical packs
-- **Dec 31** - Assigned issue [#149](https://github.com/ftooling/fcode/issues/149) in [ftooling/fcode](https://github.com/ftooling/fcode): feat(provider): show retries and wait longer between them
-- **Dec 31** - Assigned issue [#150](https://github.com/ftooling/fcode/issues/150) in [ftooling/fcode](https://github.com/ftooling/fcode): feat(tools): a default time limit for every tool call
-- **Dec 31** - Assigned issue [#203](https://github.com/ftooling/fcode/issues/203) in [ftooling/fcode](https://github.com/ftooling/fcode): ci(release): add Preview/RC channel pipeline (vX.Y.Z-rc.N -> dogfooding -> stable)
-- **Dec 31** - Opened issue [#12](https://github.com/ftooling/fsecurity/issues/12) in [ftooling/fsecurity](https://github.com/ftooling/fsecurity): feat(report): add responsible disclosure advisory bundle and SARIF/H1 parity
-- **Dec 31** - Opened issue [#11](https://github.com/ftooling/fsecurity/issues/11) in [ftooling/fsecurity](https://github.com/ftooling/fsecurity): feat(poc): isolated command/HTTP PoC verification harness with proof hashes
-- **Dec 31** - Opened issue [#10](https://github.com/ftooling/fsecurity/issues/10) in [ftooling/fsecurity](https://github.com/ftooling/fsecurity): Live SARIF & Finding Triage UI: CWE/CVSS/severity filters
-- **Dec 31** - Opened issue [#9](https://github.com/ftooling/fsecurity/issues/9) in [ftooling/fsecurity](https://github.com/ftooling/fsecurity): Sandboxed Tool Bridges: Semgrep/Nuclei/Trivy/Gitleaks scope guard
-- **Dec 31** - Labeled issue [#18](https://github.com/ftooling/freverse/issues/18) in [ftooling/freverse](https://github.com/ftooling/freverse): feat(desktop): RE workspace panels via fcode plugin UI extension bridge
-- **Dec 31** - Opened issue [#18](https://github.com/ftooling/freverse/issues/18) in [ftooling/freverse](https://github.com/ftooling/freverse): feat(desktop): RE workspace panels via fcode plugin UI extension bridge
-- **Dec 31** - Labeled issue [#17](https://github.com/ftooling/freverse/issues/17) in [ftooling/freverse](https://github.com/ftooling/freverse): feat(ios): IPA/Info.plist/entitlements/Mach-O/class-dump static analysis
+- **Jan 1** - Pushed to [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Jan 1** - Closed issue [#152](https://github.com/ftooling/fcode/issues/152) in [ftooling/fcode](https://github.com/ftooling/fcode): feat(cli): sign in to a provider from /connect
+- **Jan 1** - Merged PR [#232](https://github.com/ftooling/fcode/pull/232) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Jan 1** - Commented on PR [#228](https://github.com/ftooling/fcode/pull/228#issuecomment-8269373044) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Jan 1** - Closed issue [#64](https://github.com/ftooling/fcode/issues/64) in [ftooling/fcode](https://github.com/ftooling/fcode): feat(mcp): cached tool manifests, lazy reconnect, and per-server tool toggles
+- **Jan 1** - Closed issue [#213](https://github.com/ftooling/fcode/issues/213) in [ftooling/fcode](https://github.com/ftooling/fcode): feat(eval): behavioral model-in-the-loop eval suite for prompts and MCP tools
+- **Jan 1** - Merged PR [#231](https://github.com/ftooling/fcode/pull/231) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Jan 1** - Closed issue [#173](https://github.com/ftooling/fcode/issues/173) in [ftooling/fcode](https://github.com/ftooling/fcode): feat(memory): hybrid FTS5 and opt-in local embedding search over agent journals
+- **Jan 1** - Merged PR [#229](https://github.com/ftooling/fcode/pull/229) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Jan 1** - Commented on PR [#228](https://github.com/ftooling/fcode/pull/228#issuecomment-8268449426) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Jan 1** - Reviewed PR [#228](https://github.com/ftooling/fcode/pull/228#pullrequestreview-6579864308) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Jan 1** - Merged PR [#23](https://github.com/ftooling/ftooling.github.io/pull/23) in [ftooling/ftooling.github.io](https://github.com/ftooling/ftooling.github.io)
+- **Jan 1** - Commented on PR [#228](https://github.com/ftooling/fcode/pull/228#issuecomment-8267965560) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Jan 1** - Merged PR [#233](https://github.com/ftooling/fcode/pull/233) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Jan 1** - Opened PR [#233](https://github.com/ftooling/fcode/pull/233) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Jan 1** - Pushed to [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
+- **Jan 1** - Merged PR [#27](https://github.com/furkankoykiran/blog/pull/27) in [furkankoykiran/blog](https://github.com/furkankoykiran/blog)
+- **Jan 1** - Commented on PR [#230](https://github.com/ftooling/fcode/pull/230#issuecomment-8267514204) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Jan 1** - Opened PR [#232](https://github.com/ftooling/fcode/pull/232) in [ftooling/fcode](https://github.com/ftooling/fcode)
+- **Jan 1** - Commented on PR [#230](https://github.com/ftooling/fcode/pull/230#issuecomment-8265982773) in [ftooling/fcode](https://github.com/ftooling/fcode)
 <!-- ACTIVITY_END -->
 
 ---
